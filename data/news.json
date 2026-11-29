@@ -1,5 +1,61 @@
 [
   {
+    "id": "news_c49a7ea55a664d4f",
+    "title": "Prediction market court moves will take some time: State of Crypto",
+    "platform": "news",
+    "content_type": "article",
+    "url": "https://www.coindesk.com/policy/2026/11/29/prediction-market-court-moves-will-take-some-time-state-of-crypto",
+    "published_at": "2026-11-29T22:22:44Z",
+    "engagement": 0,
+    "summary": "",
+    "tags": [
+      "news",
+      "coindesk"
+    ]
+  },
+  {
+    "id": "news_654976fea8e0b50b",
+    "title": "Top cryptographers form review group as rumors swirl over AI breakthroughs in encryption",
+    "platform": "news",
+    "content_type": "article",
+    "url": "https://www.coindesk.com/tech/2026/11/29/top-cryptographers-form-review-group-as-rumors-swirl-over-ai-breakthroughs-in-encryption",
+    "published_at": "2026-11-29T18:27:05Z",
+    "engagement": 0,
+    "summary": "",
+    "tags": [
+      "news",
+      "coindesk"
+    ]
+  },
+  {
+    "id": "news_55759c869e099db6",
+    "title": "Bitcoin ETFs Shatter Monthly Outflow Record With $5.5 Billion Exit in November",
+    "platform": "news",
+    "content_type": "article",
+    "url": "https://decrypt.co/384229/bitcoin-etfs-worst-month-ever-outflows-top-5-billion",
+    "published_at": "2026-11-29T17:01:02Z",
+    "engagement": 0,
+    "summary": "U.S. spot Bitcoin ETFs have shed about $5.5 billion in November, surpassing June’s record of $4.51 billion, after an eighth straight day of outflows on Friday.",
+    "tags": [
+      "news",
+      "decrypt"
+    ]
+  },
+  {
+    "id": "news_fc9fe829ca485193",
+    "title": "What Is Qwen? A Guide to Alibaba’s AI Model Family",
+    "platform": "news",
+    "content_type": "article",
+    "url": "https://decrypt.co/resources/what-is-qwen-guide-alibaba-ai-model-family",
+    "published_at": "2026-11-29T16:01:02Z",
+    "engagement": 0,
+    "summary": "Alibaba’s Qwen family powers everything from pocket-sized chatbots to trillion-parameter AI agents. Here’s how it overtook Meta’s Llama, how its models work, and which ones you should use right now.",
+    "tags": [
+      "news",
+      "decrypt"
+    ]
+  },
+  {
     "id": "news_043a2bf5f6f78168",
     "title": "Here’s what happened in crypto today",
     "platform": "news",
@@ -571,62 +627,6 @@
     "tags": [
       "news",
       "coindesk"
-    ]
-  },
-  {
-    "id": "news_39a447c0199063ab",
-    "title": "Ethereum Sets December 15 Date for Delayed Glamsterdam Testnet Upgrade",
-    "platform": "news",
-    "content_type": "article",
-    "url": "https://decrypt.co/384104/ethereum-sets-december-15-date-for-delayed-glamsterdam-testnet-upgrade",
-    "published_at": "2026-11-27T10:15:51Z",
-    "engagement": 0,
-    "summary": "Core developers will ship Glamsterdam's contested gas changes unaltered, after security concerns halted the Hoodi fork in October.",
-    "tags": [
-      "news",
-      "decrypt"
-    ]
-  },
-  {
-    "id": "news_72634380a990891e",
-    "title": "Tether can freeze stolen crypto in minutes. Getting it back can take years.",
-    "platform": "news",
-    "content_type": "article",
-    "url": "https://www.coindesk.com/business/2026/11/27/tether-can-freeze-stolen-crypto-in-minutes-getting-it-back-can-take-years",
-    "published_at": "2026-11-27T10:00:00Z",
-    "engagement": 0,
-    "summary": "",
-    "tags": [
-      "news",
-      "coindesk"
-    ]
-  },
-  {
-    "id": "news_3784e54368040810",
-    "title": "Bitcoin tops $61,000 as Nasdaq futures extend Wednesday’s rebound",
-    "platform": "news",
-    "content_type": "article",
-    "url": "https://www.coindesk.com/markets/2026/11/27/bitcoin-tops-usd61-000-as-nasdaq-futures-extend-wednesday-s-rebound",
-    "published_at": "2026-11-27T09:49:55Z",
-    "engagement": 0,
-    "summary": "",
-    "tags": [
-      "news",
-      "coindesk"
-    ]
-  },
-  {
-    "id": "news_6e6225f8e361aa44",
-    "title": "Vibecoded GTA 6 PC Ports Are Now Rendering In-Game Graphics Despite Take-Two Crackdown",
-    "platform": "news",
-    "content_type": "article",
-    "url": "https://decrypt.co/384061/vibecoded-gta-6-pc-ports-are-now-rendering-in-game-graphics-despite-take-two-crackdown",
-    "published_at": "2026-11-26T22:01:02Z",
-    "engagement": 0,
-    "summary": "Some unofficial ports now hit around 20 frames per second, as developers move their work into private communities to dodge takedowns.",
-    "tags": [
-      "news",
-      "decrypt"
     ]
   }
 ]
