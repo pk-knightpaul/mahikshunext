@@ -1,5 +1,47 @@
 [
   {
+    "id": "news_c76f82cf29ba145d",
+    "title": "AI-Found Cryptography Weaknesses Not an 'Immediate Threat,' Say Anthropic and OpenAI",
+    "platform": "news",
+    "content_type": "article",
+    "url": "https://decrypt.co/384652/ai-found-cryptography-weaknesses-not-an-immediate-threat-say-anthropic-and-openai",
+    "published_at": "2026-12-06T11:37:58Z",
+    "engagement": 0,
+    "summary": "The AI firms say their discoveries don't affect post-quantum standards, as Bitcoin holders lock in a record $9 billion in losses in two days.",
+    "tags": [
+      "news",
+      "decrypt"
+    ]
+  },
+  {
+    "id": "news_953d3a1fe8e9bf3c",
+    "title": "Meta has cut 1.5M teen accounts following Australia social media ban: Reuters",
+    "platform": "news",
+    "content_type": "article",
+    "url": "https://cointelegraph.com/news/meta-has-cut-15m-teen-accounts-following-australia-social-media-ban-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published_at": "2026-12-06T10:40:00Z",
+    "engagement": 0,
+    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"> <img alt=\"Meta has cut 1.5M teen accounts following Australia social media ban: Reuters\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M95F0MX1166SFQPZ12FXWFD1/judge-hammer",
+    "tags": [
+      "news",
+      "cointelegraph"
+    ]
+  },
+  {
+    "id": "news_d520d2dd387aa27a",
+    "title": "OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat",
+    "platform": "news",
+    "content_type": "article",
+    "url": "https://cointelegraph.com/news/openai-anthropic-say-cryptography-has-weaknesses-but-faces-no-immediate-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published_at": "2026-12-06T07:40:00Z",
+    "engagement": 0,
+    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"> <img alt=\"OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M954KMKS9XK886C4016VPJN1/16codemoni",
+    "tags": [
+      "news",
+      "cointelegraph"
+    ]
+  },
+  {
     "id": "news_3fea09f015696301",
     "title": "Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat",
     "platform": "news",
@@ -504,20 +546,6 @@
     ]
   },
   {
-    "id": "news_209221454a45f195",
-    "title": "Espresso clocks 17-second average in quantum-resistant Bitcoin test",
-    "platform": "news",
-    "content_type": "article",
-    "url": "https://cointelegraph.com/news/espresso-clocks-average-quantum-resistant-bitcoin-test?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published_at": "2026-12-04T16:00:00Z",
-    "engagement": 0,
-    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"> <img alt=\"Espresso clocks 17-second average in quantum-resistant Bitcoin test\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7SM359KWG92A5Y8EAMD2EM8/hi-a-simple-breakdown-",
-    "tags": [
-      "news",
-      "cointelegraph"
-    ]
-  },
-  {
     "id": "news_f5af080bde8c534b",
     "title": "Standard Chartered Halves Long-Term Bitcoin Forecasts Over AI, Quantum Risks",
     "platform": "news",
@@ -543,20 +571,6 @@
     "tags": [
       "news",
       "coindesk"
-    ]
-  },
-  {
-    "id": "news_426fa7750765de17",
-    "title": "Hyperliquid’s post-quantum technical proposal expected in Q1 2027",
-    "platform": "news",
-    "content_type": "article",
-    "url": "https://cointelegraph.com/news/hyperliquid-post-quantum-technical-proposal-q1-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published_at": "2026-12-04T13:49:00Z",
-    "engagement": 0,
-    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"> <img alt=\"Hyperliquid’s post-quantum technical proposal expected in Q1 2027\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M90KNM9452JGDVA38ZEQ2NM2/hi-what-are-quantum-resi",
-    "tags": [
-      "news",
-      "cointelegraph"
     ]
   },
   {
@@ -610,20 +624,6 @@
     "published_at": "2026-12-04T10:36:15Z",
     "engagement": 0,
     "summary": "Nvidia's CEO conceded chips were being smuggled into China, as Elizabeth Warren accused him of lying to Congress and Trump hedged his support.",
-    "tags": [
-      "news",
-      "decrypt"
-    ]
-  },
-  {
-    "id": "news_df65d9e305244a0c",
-    "title": "Your Coins Are Fine? OpenAI and Anthropic Haven’t Broken RSA Encryption: Report",
-    "platform": "news",
-    "content_type": "article",
-    "url": "https://decrypt.co/384540/your-coins-are-fine-openai-anthropic-havent-broken-encryption",
-    "published_at": "2026-12-03T22:06:03Z",
-    "engagement": 0,
-    "summary": "New disclosures from OpenAI and Anthropic sparked a global encryption scare, but people briefed on the findings say RSA-2048 remains intact.",
     "tags": [
       "news",
       "decrypt"
