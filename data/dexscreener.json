@@ -1,207 +1,235 @@
 [
   {
-    "id": "dexscreener_solana_FpMtPA26TtzoZnkdRSzbb6gfLWdyDfYCzwiwFgWwGfL6",
-    "title": "Boosted token on SOLANA: FpMtPA26...",
+    "id": "dexscreener_base_0xE792555c82f3992D33311C6F81aC27d6F0B44384",
+    "title": "Boosted token on BASE: 0xE79255...",
     "platform": "dexscreener",
     "content_type": "trending",
-    "url": "https://dexscreener.com/solana/fpmtpa26ttzoznkdrszbb6gflwdydfyczwiwfgwwgfl6",
-    "published_at": "2026-12-10T15:03:33Z",
-    "engagement": 10,
-    "summary": "Hello kitty for niggis",
-    "tags": [
-      "dex",
-      "solana"
-    ]
-  },
-  {
-    "id": "dexscreener_ethereum_0x2E44A3EF346A5b0a184f27da4495ebf9FdbAF30b",
-    "title": "Boosted token on ETHEREUM: 0x2E44A3...",
-    "platform": "dexscreener",
-    "content_type": "trending",
-    "url": "https://dexscreener.com/ethereum/0x2e44a3ef346a5b0a184f27da4495ebf9fdbaf30b",
-    "published_at": "2026-12-10T15:03:33Z",
-    "engagement": 30,
-    "summary": "$ZUZU the puppy, was rescued by \n@vitalikbuterin | VB Hold 17% of total supply",
-    "tags": [
-      "dex",
-      "ethereum"
-    ]
-  },
-  {
-    "id": "dexscreener_bsc_0xc65De44591906abC4ee66A228432caeFbb4d7777",
-    "title": "Boosted token on BSC: 0xc65De4...",
-    "platform": "dexscreener",
-    "content_type": "trending",
-    "url": "https://dexscreener.com/bsc/0xc65de44591906abc4ee66a228432caefbb4d7777",
-    "published_at": "2026-12-10T15:03:33Z",
-    "engagement": 50,
-    "summary": "The 2021 legend is back. \n\nEverGrow Coin - $EGC\nRebuilt for 2026 on BNB Chain.\n\n💰 80% BUSD rewards\n💧 10% auto LP\n🔥 10% burn\n\nHold. Earn. Grow.",
-    "tags": [
-      "dex",
-      "bsc"
-    ]
-  },
-  {
-    "id": "dexscreener_solana_6nTsBB83BbXz6iyh7HB9oCKDu1jTSVVur6eKrtDdpump",
-    "title": "Boosted token on SOLANA: 6nTsBB83...",
-    "platform": "dexscreener",
-    "content_type": "trending",
-    "url": "https://dexscreener.com/solana/6ntsbb83bbxz6iyh7hb9ockdu1jtsvvur6ekrtddpump",
-    "published_at": "2026-12-10T15:03:33Z",
-    "engagement": 30,
-    "summary": "A new class of Solana launchpad. Powered by our NLS-01 encoding engine, every token is assigned a machine-derived identity before being deployed on-chain.",
-    "tags": [
-      "dex",
-      "solana"
-    ]
-  },
-  {
-    "id": "dexscreener_elysium_0xdcF07e937fc04aC32CA58d5C580753497451e4c0",
-    "title": "Boosted token on ELYSIUM: 0xdcF07e...",
-    "platform": "dexscreener",
-    "content_type": "trending",
-    "url": "https://dexscreener.com/elysium/0xdcf07e937fc04ac32ca58d5c580753497451e4c0",
-    "published_at": "2026-12-10T15:03:33Z",
-    "engagement": 10,
-    "summary": "The river of gold runs through Elysium. 🏛\n\nPactolus lets you find any Uniswap v4 pool, visualize exactly where its liquidity sits, check what your price range would have earned, and add liquidity in just a few clicks.\n\nStraight through Uniswap’s own contracts.",
-    "tags": [
-      "dex",
-      "elysium"
-    ]
-  },
-  {
-    "id": "dexscreener_solana_3jbz2QrC86HUJ9N17wpfUqNLqS3uLobpgbtN2fiipump",
-    "title": "Boosted token on SOLANA: 3jbz2QrC...",
-    "platform": "dexscreener",
-    "content_type": "trending",
-    "url": "https://dexscreener.com/solana/3jbz2qrc86huj9n17wpfuqnlqs3ulobpgbtn2fiipump",
-    "published_at": "2026-12-10T15:03:33Z",
-    "engagement": 10,
-    "summary": "Satoshi funds are SAFU",
-    "tags": [
-      "dex",
-      "solana"
-    ]
-  },
-  {
-    "id": "dexscreener_solana_F8qwE875ehxvxbRfD4CqDeaEd7iMcgnne3BgzqgEpump",
-    "title": "Boosted token on SOLANA: F8qwE875...",
-    "platform": "dexscreener",
-    "content_type": "trending",
-    "url": "https://dexscreener.com/solana/f8qwe875ehxvxbrfd4cqdeaed7imcgnne3bgzqgepump",
-    "published_at": "2026-12-10T15:03:33Z",
-    "engagement": 10,
-    "summary": "$ASAMI is a community led memecoin on Solana inspired by Asami, the newest AI companion from Animates, the creators of Ani.\n\nPowered by Grok Voice, Asami brings a unique personality to life with two way communication capabilities across Grok, ChatGPT and other AI agents via Anima",
-    "tags": [
-      "dex",
-      "solana"
-    ]
-  },
-  {
-    "id": "dexscreener_solana_4uCFxDBzH7NnXsxdiKVUN3qbibmenR6CquLUMkrapump",
-    "title": "Boosted token on SOLANA: 4uCFxDBz...",
-    "platform": "dexscreener",
-    "content_type": "trending",
-    "url": "https://dexscreener.com/solana/4ucfxdbzh7nnxsxdikvun3qbibmenr6cqulumkrapump",
-    "published_at": "2026-12-10T15:03:33Z",
-    "engagement": 30,
-    "summary": "THIS IS LITERALLY THE SECOND COMING OF DOGE\n\nEveryone knows Kabosu, the face of the biggest memecoin in history, but there was actually another DOGE\n\nIn 2013, The Verge revealed the two Shiba Inus behind the most iconic Doge images: Kabosu and Suki, aka Hipster Doge\n\nBoth dogs ha",
-    "tags": [
-      "dex",
-      "solana"
-    ]
-  },
-  {
-    "id": "dexscreener_robinhood_0xE792555c82f3992D33311C6F81aC27d6F0B44384",
-    "title": "Boosted token on ROBINHOOD: 0xE79255...",
-    "platform": "dexscreener",
-    "content_type": "trending",
-    "url": "https://dexscreener.com/robinhood/0xe792555c82f3992d33311c6f81ac27d6f0b44384",
-    "published_at": "2026-12-10T15:03:33Z",
+    "url": "https://dexscreener.com/base/0xe792555c82f3992d33311c6f81ac27d6f0b44384",
+    "published_at": "2026-12-11T07:55:30Z",
     "engagement": 30,
     "summary": "Cross Chain Launchpad",
+    "tags": [
+      "dex",
+      "base"
+    ]
+  },
+  {
+    "id": "dexscreener_solana_DuKQid67JMBbwKciyLyb3mcGGsnXYYP5NaPWH5zb35ax",
+    "title": "Boosted token on SOLANA: DuKQid67...",
+    "platform": "dexscreener",
+    "content_type": "trending",
+    "url": "https://dexscreener.com/solana/dukqid67jmbbwkciylyb3mcggsnxyyp5napwh5zb35ax",
+    "published_at": "2026-12-11T07:55:30Z",
+    "engagement": 30,
+    "summary": "Quantum Clawde ($QLAWDE) 🐱⚛️ The AI lab cat that escaped Schrödinger’s box and landed on Solana. Planned $QTC (Quantus) pair and holder rewards.",
+    "tags": [
+      "dex",
+      "solana"
+    ]
+  },
+  {
+    "id": "dexscreener_solana_98qEi32f1v6bUTVfWyEU1yL5EiSraFHEUFvSW75Rkray",
+    "title": "Boosted token on SOLANA: 98qEi32f...",
+    "platform": "dexscreener",
+    "content_type": "trending",
+    "url": "https://dexscreener.com/solana/98qei32f1v6butvfwyeu1yl5eisrafheufvsw75rkray",
+    "published_at": "2026-12-11T07:55:30Z",
+    "engagement": 50,
+    "summary": "KORE is where trading meets gaming. A competitive Web3 universe where traders challenge each other using real-time financial markets. Collect unique pixel characters, enter trading arenas, challenge opponents and climb the global leaderboard. KORE Coin is designed to power the ec",
+    "tags": [
+      "dex",
+      "solana"
+    ]
+  },
+  {
+    "id": "dexscreener_solana_DPMfWCdn5LSP16jE7LDUUKtLS13ghTLFzzqfUk2LETCH",
+    "title": "Boosted token on SOLANA: DPMfWCdn...",
+    "platform": "dexscreener",
+    "content_type": "trending",
+    "url": "https://dexscreener.com/solana/dpmfwcdn5lsp16je7lduuktls13ghtlfzzqfuk2letch",
+    "published_at": "2026-12-11T07:55:30Z",
+    "engagement": 10,
+    "summary": "$YHCTE is a Bitcoin-native memecoin inspired by $ETCHY. Originally etched as a custom Rune on Bitcoin and tradable on Solana through Etchy, it celebrates the community and meme culture of the Etchy ecosystem. Bitcoin Rune ID: 975367:89",
+    "tags": [
+      "dex",
+      "solana"
+    ]
+  },
+  {
+    "id": "dexscreener_solana_59TtnkSEBXWMLZkMdMnPt45qwyhxescXAm19xSkNpump",
+    "title": "Boosted token on SOLANA: 59TtnkSE...",
+    "platform": "dexscreener",
+    "content_type": "trending",
+    "url": "https://dexscreener.com/solana/59ttnksebxwmlzkmdmnpt45qwyhxescxam19xsknpump",
+    "published_at": "2026-12-11T07:55:30Z",
+    "engagement": 40,
+    "summary": "Just a Quantum Guy",
+    "tags": [
+      "dex",
+      "solana"
+    ]
+  },
+  {
+    "id": "dexscreener_solana_4hn249bQbXJvARWeraX2AtWYzeJES4zS3pk3HmghxP7a",
+    "title": "Boosted token on SOLANA: 4hn249bQ...",
+    "platform": "dexscreener",
+    "content_type": "trending",
+    "url": "https://dexscreener.com/solana/4hn249bqbxjvarwerax2atwyzejes4zs3pk3hmghxp7a",
+    "published_at": "2026-12-11T07:55:30Z",
+    "engagement": 30,
+    "summary": "ca matches the one on bitcoins video",
+    "tags": [
+      "dex",
+      "solana"
+    ]
+  },
+  {
+    "id": "dexscreener_solana_h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump",
+    "title": "Boosted token on SOLANA: h649hRTw...",
+    "platform": "dexscreener",
+    "content_type": "trending",
+    "url": "https://dexscreener.com/solana/h649hrtwulgwh68bzeq8ezqburvdloix8ckrcv3pump",
+    "published_at": "2026-12-11T07:55:30Z",
+    "engagement": 10,
+    "summary": "Trending/boosted token pair on DexScreener.",
+    "tags": [
+      "dex",
+      "solana"
+    ]
+  },
+  {
+    "id": "dexscreener_solana_6yfv6ZqxzgjjXMjhp16broTfoKy8qczxZcj7vCaxpump",
+    "title": "Boosted token on SOLANA: 6yfv6Zqx...",
+    "platform": "dexscreener",
+    "content_type": "trending",
+    "url": "https://dexscreener.com/solana/6yfv6zqxzgjjxmjhp16brotfoky8qczxzcj7vcaxpump",
+    "published_at": "2026-12-11T07:55:30Z",
+    "engagement": 10,
+    "summary": "The official Jizzmas2.",
+    "tags": [
+      "dex",
+      "solana"
+    ]
+  },
+  {
+    "id": "dexscreener_solana_4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump",
+    "title": "Boosted token on SOLANA: 4y9vKsAb...",
+    "platform": "dexscreener",
+    "content_type": "trending",
+    "url": "https://dexscreener.com/solana/4y9vksabgb4nznq8s2qxwm5bvn4hpexvhafk56uppump",
+    "published_at": "2026-12-11T07:55:30Z",
+    "engagement": 100,
+    "summary": "pepe stopped trading frog coins and bought the hoodie.",
+    "tags": [
+      "dex",
+      "solana"
+    ]
+  },
+  {
+    "id": "dexscreener_solana_5FCUrqQYEz6N2MYZVjMUFvCdXi772ZoCHnbrb4voices",
+    "title": "Boosted token on SOLANA: 5FCUrqQY...",
+    "platform": "dexscreener",
+    "content_type": "trending",
+    "url": "https://dexscreener.com/solana/5fcurqqyez6n2myzvjmufvcdxi772zochnbrb4voices",
+    "published_at": "2026-12-11T07:55:30Z",
+    "engagement": 10,
+    "summary": "one tap and you're matched with a random stranger for an anonymous voice-only chat\n\nno names, no sign-ups, just 2 voices",
+    "tags": [
+      "dex",
+      "solana"
+    ]
+  },
+  {
+    "id": "dexscreener_solana_6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8",
+    "title": "Boosted token on SOLANA: 6SjiDj8z...",
+    "platform": "dexscreener",
+    "content_type": "trending",
+    "url": "https://dexscreener.com/solana/6sjidj8z9brmduciyaybj4pqgm2ofpgwpkd8futg1qu8",
+    "published_at": "2026-12-11T07:55:30Z",
+    "engagement": 10,
+    "summary": "Poppy was tormented with garden tools, violently shaken inside a cage, stabbed, struck with bricks, attacked by a fraternity house dog, shot, covered in gasoline, and burned alive. It further alleges that remains were fed to a dog named Bubba and that videos circulated on Snapcha",
+    "tags": [
+      "dex",
+      "solana"
+    ]
+  },
+  {
+    "id": "dexscreener_solana_8Wr9kSZcE7Vs69gtfYaFoRM9BeWnW2GtDH3E17UPpump",
+    "title": "Boosted token on SOLANA: 8Wr9kSZc...",
+    "platform": "dexscreener",
+    "content_type": "trending",
+    "url": "https://dexscreener.com/solana/8wr9kszce7vs69gtfyaform9bewnw2gtdh3e17uppump",
+    "published_at": "2026-12-11T07:55:30Z",
+    "engagement": 30,
+    "summary": "Deep in a mysterious forest, Felix the Kat stumbled upon a doorway to another world.\n\nCuriosity led him inside, where he discovered a wild universe of flying coins, endless possibilities, and overwhelming chaos.\n\nHe raced through this strange new world, eventually breaking free a",
+    "tags": [
+      "dex",
+      "solana"
+    ]
+  },
+  {
+    "id": "dexscreener_solana_DRqLZse3fsYcraHQzM65pKEvURu2eyfoEWAN3uV6pump",
+    "title": "Boosted token on SOLANA: DRqLZse3...",
+    "platform": "dexscreener",
+    "content_type": "trending",
+    "url": "https://dexscreener.com/solana/drqlzse3fsycrahqzm65pkevuru2eyfoewan3uv6pump",
+    "published_at": "2026-12-11T07:55:30Z",
+    "engagement": 10,
+    "summary": "Just a beaten down donkey trying to make it in the world of meme coins. Are you Nupu?",
+    "tags": [
+      "dex",
+      "solana"
+    ]
+  },
+  {
+    "id": "dexscreener_robinhood_0x0Cb94538dDA636aDf1fBa1e756179425db8EB622",
+    "title": "Boosted token on ROBINHOOD: 0x0Cb945...",
+    "platform": "dexscreener",
+    "content_type": "trending",
+    "url": "https://dexscreener.com/robinhood/0x0cb94538dda636adf1fba1e756179425db8eb622",
+    "published_at": "2026-12-11T07:55:30Z",
+    "engagement": 10,
+    "summary": "He heard things were different over here.\nSo he changed his hoodie.\n\nStill tired. Still overthinking. Still Wojak.\n\nMeet GREEN WOJAK. 🟢\nNew chain. Same feelings.",
     "tags": [
       "dex",
       "robinhood"
     ]
   },
   {
-    "id": "dexscreener_solana_E34jN7HCA9HMxicogDF2pp46TxKJHRZqPDtZYJfyuzV1",
-    "title": "Boosted token on SOLANA: E34jN7HC...",
+    "id": "dexscreener_base_0x68dfBCc2Ec99A8EdF8b38D90501dBC4B83E4Fee1",
+    "title": "Boosted token on BASE: 0x68dfBC...",
     "platform": "dexscreener",
     "content_type": "trending",
-    "url": "https://dexscreener.com/solana/e34jn7hca9hmxicogdf2pp46txkjhrzqpdtzyjfyuzv1",
-    "published_at": "2026-12-10T15:03:33Z",
+    "url": "https://dexscreener.com/base/0x68dfbcc2ec99a8edf8b38d90501dbc4b83e4fee1",
+    "published_at": "2026-12-11T07:55:30Z",
+    "engagement": 50,
+    "summary": "Baby Bitcoin, the original since 2021. The first project to put the Baby Bitcoin name out there, and still home to the original domain, A stock meme on Base, paired with Strategy (MSTR), the company best known for holding Bitcoin.",
+    "tags": [
+      "dex",
+      "base"
+    ]
+  },
+  {
+    "id": "dexscreener_solana_GVzhPxhxLNBvV7jQJBBa5RvzGexxm6PxcE2NGohLpump",
+    "title": "Boosted token on SOLANA: GVzhPxhx...",
+    "platform": "dexscreener",
+    "content_type": "trending",
+    "url": "https://dexscreener.com/solana/gvzhpxhxlnbvv7jqjbba5rvzgexxm6pxce2ngohlpump",
+    "published_at": "2026-12-11T07:55:30Z",
     "engagement": 10,
-    "summary": "2027",
+    "summary": "The real funny money is the dollar the Fed keeps printing.",
     "tags": [
       "dex",
       "solana"
     ]
   },
   {
-    "id": "dexscreener_bsc_0x9afdCC2CBf8b04b3c89d01E99095ef9b2261FFFf",
-    "title": "Boosted token on BSC: 0x9afdCC...",
+    "id": "dexscreener_solana_As3rxG4S3zAfWiKfxdJmZNP2YERkif94yio9MZ7Jpump",
+    "title": "Boosted token on SOLANA: As3rxG4S...",
     "platform": "dexscreener",
     "content_type": "trending",
-    "url": "https://dexscreener.com/bsc/0x9afdcc2cbf8b04b3c89d01e99095ef9b2261ffff",
-    "published_at": "2026-12-10T15:03:33Z",
-    "engagement": 10,
-    "summary": "Whooper (Chinese name: 汉堡猫) is a community meme coin inspired by a calico cat whose leg markings look like a tiny burger. Trading tax / creator fees go to a public donation wallet and are used to buy burgers for homeless people and orphanages, donated in Whooper's name. Every don",
-    "tags": [
-      "dex",
-      "bsc"
-    ]
-  },
-  {
-    "id": "dexscreener_solana_7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
-    "title": "Boosted token on SOLANA: 7jHGjfwe...",
-    "platform": "dexscreener",
-    "content_type": "trending",
-    "url": "https://dexscreener.com/solana/7jhgjfwer6d7emjvpuhjdxprxsqk7tdz7bxvyhefpump",
-    "published_at": "2026-12-10T15:03:33Z",
-    "engagement": 10,
-    "summary": "Trending/boosted token pair on DexScreener.",
-    "tags": [
-      "dex",
-      "solana"
-    ]
-  },
-  {
-    "id": "dexscreener_solana_6icJeJwPdPdfRH9teSJDzsbMSzyRo9aHzP6TW3dihpos",
-    "title": "Boosted token on SOLANA: 6icJeJwP...",
-    "platform": "dexscreener",
-    "content_type": "trending",
-    "url": "https://dexscreener.com/solana/6icjejwpdpdfrh9tesjdzsbmszyro9ahzp6tw3dihpos",
-    "published_at": "2026-12-10T15:03:33Z",
-    "engagement": 10,
-    "summary": "Contract Address ($CA) — the token born from the eternal “what’s the CA?” spam that lives in every crypto chat and comment section.\n\nLaunched on the Hatchery , rewards for holding in $BITCOIN. Mindshare meta. Inevitable. The CA is the CA. ❤️💛💙",
-    "tags": [
-      "dex",
-      "solana"
-    ]
-  },
-  {
-    "id": "dexscreener_solana_ASQAXq3M6N7WKJHdKNFUJMPfRcBCfpjR6qXFRnNjHPAY",
-    "title": "Boosted token on SOLANA: ASQAXq3M...",
-    "platform": "dexscreener",
-    "content_type": "trending",
-    "url": "https://dexscreener.com/solana/asqaxq3m6n7wkjhdknfujmpfrcbcfpjr6qxfrnnjhpay",
-    "published_at": "2026-12-10T15:03:33Z",
-    "engagement": 10,
-    "summary": "**HOSTPAY ($HPAY)** is the native ecosystem token powering HOSTPAY, a Solana-based token launchpad built around real utility, developer rewards and community participation.\n\nThe HOSTPAY Token Factory allows developers to launch their own tokens and connect them to an existing Sol",
-    "tags": [
-      "dex",
-      "solana"
-    ]
-  },
-  {
-    "id": "dexscreener_solana_AUpmNmDVaBs5LZSef978pMwLmWSDXXjcxH23cC9kpump",
-    "title": "Boosted token on SOLANA: AUpmNmDV...",
-    "platform": "dexscreener",
-    "content_type": "trending",
-    "url": "https://dexscreener.com/solana/aupmnmdvabs5lzsef978pmwlmwsdxxjcxh23cc9kpump",
-    "published_at": "2026-12-10T15:03:33Z",
+    "url": "https://dexscreener.com/solana/as3rxg4s3zafwikfxdjmznp2yerkif94yio9mz7jpump",
+    "published_at": "2026-12-11T07:55:30Z",
     "engagement": 10,
     "summary": "Trending/boosted token pair on DexScreener.",
     "tags": [
@@ -210,59 +238,17 @@
     ]
   },
   {
-    "id": "dexscreener_solana_qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump",
-    "title": "Boosted token on SOLANA: qrzxt6CX...",
+    "id": "dexscreener_solana_28gVKHP5p3KNttvzMA4dLe7iwpG7coTK6MCaiHuXpump",
+    "title": "Boosted token on SOLANA: 28gVKHP5...",
     "platform": "dexscreener",
     "content_type": "trending",
-    "url": "https://dexscreener.com/solana/qrzxt6cx2c9hnefcehjtotiha7fyefy5ji7dmkrpump",
-    "published_at": "2026-12-10T15:03:33Z",
+    "url": "https://dexscreener.com/solana/28gvkhp5p3knttvzma4dle7iwpg7cotk6mcaihuxpump",
+    "published_at": "2026-12-11T07:55:30Z",
     "engagement": 100,
-    "summary": "HOLD it",
+    "summary": "128 photonic qubits on a PCIe card. Boot it in your browser.",
     "tags": [
       "dex",
       "solana"
-    ]
-  },
-  {
-    "id": "dexscreener_solana_61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4",
-    "title": "Boosted token on SOLANA: 61ZExsqw...",
-    "platform": "dexscreener",
-    "content_type": "trending",
-    "url": "https://dexscreener.com/solana/61zexsqwkqdbsbdjkpyya4ufhgvctdctazz34iyuf4a4",
-    "published_at": "2026-12-10T15:03:33Z",
-    "engagement": 100,
-    "summary": "$Doge went public. $Zoge went private.\nHold $Zoge. Earn $Zec.",
-    "tags": [
-      "dex",
-      "solana"
-    ]
-  },
-  {
-    "id": "dexscreener_bsc_0x1576f3999113aBC1B45CE0C4417A06F625456402",
-    "title": "Boosted token on BSC: 0x1576f3...",
-    "platform": "dexscreener",
-    "content_type": "trending",
-    "url": "https://dexscreener.com/bsc/0x1576f3999113abc1b45ce0c4417a06f625456402",
-    "published_at": "2026-12-10T15:03:33Z",
-    "engagement": 100,
-    "summary": "XANAI is an AI ecosystem bringing hundreds of AI models together in one place, private AI, powerful tools and direct integrations with popular messengers.\n\n\nPrivate AI aggregator for apps and messengers",
-    "tags": [
-      "dex",
-      "bsc"
-    ]
-  },
-  {
-    "id": "dexscreener_bsc_0xEb07E5468B38fBa7f59eD714378D51c0f5077777",
-    "title": "Boosted token on BSC: 0xEb07E5...",
-    "platform": "dexscreener",
-    "content_type": "trending",
-    "url": "https://dexscreener.com/bsc/0xeb07e5468b38fba7f59ed714378d51c0f5077777",
-    "published_at": "2026-12-10T15:03:33Z",
-    "engagement": 100,
-    "summary": "The dog of Binance.",
-    "tags": [
-      "dex",
-      "bsc"
     ]
   }
 ]
