@@ -1,11 +1,39 @@
 [
   {
-    "id": "news_811b2e174c1380a1",
-    "title": "After AI ate the seed funding, crypto venture faces 2027 reckoning",
+    "id": "news_60ee3adc4e962c63",
+    "title": "How AI Is Hunting Bugs in Crypto Code and Cryptography",
     "platform": "news",
     "content_type": "article",
-    "url": "https://www.coindesk.com/business/2026/12/11/after-ai-ate-the-seed-funding-crypto-venture-faces-2027-reckoning",
-    "published_at": "2026-12-11T23:38:01Z",
+    "url": "https://decrypt.co/resources/how-ai-is-hunting-bugs-in-crypto-code-and-cryptography",
+    "published_at": "2026-12-12T15:01:03Z",
+    "engagement": 0,
+    "summary": "AI models are finding bugs in crypto code and cryptography, a boon for auditors that could also help attackers find weaknesses first.",
+    "tags": [
+      "news",
+      "decrypt"
+    ]
+  },
+  {
+    "id": "news_939e16617b7573ed",
+    "title": "A 'Darwinian market' is coming, and Fed is the reason",
+    "platform": "news",
+    "content_type": "article",
+    "url": "https://www.coindesk.com/opinion/2026/12/12/a-darwinian-market-is-coming-and-fed-is-the-reason",
+    "published_at": "2026-12-12T15:00:00Z",
+    "engagement": 0,
+    "summary": "",
+    "tags": [
+      "news",
+      "coindesk"
+    ]
+  },
+  {
+    "id": "news_a82e2b4801f40dfd",
+    "title": "Bitcoin rebounds toward $48,000 as it closes in on snapping nine-week slide",
+    "platform": "news",
+    "content_type": "article",
+    "url": "https://www.coindesk.com/markets/2026/12/12/bitcoin-rebounds-toward-usd48-000-as-it-closes-in-on-snapping-nine-week-slide",
+    "published_at": "2026-12-12T13:38:00Z",
     "engagement": 0,
     "summary": "",
     "tags": [
@@ -19,12 +47,68 @@
     "platform": "news",
     "content_type": "article",
     "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published_at": "2026-12-11T21:57:21Z",
+    "published_at": "2026-12-12T13:19:00Z",
     "engagement": 0,
     "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"> <img alt=\"Here’s what happened in crypto today\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg\" /> </p> <p>Need to know what ha",
     "tags": [
       "news",
       "cointelegraph"
+    ]
+  },
+  {
+    "id": "news_b76c242b78255dcd",
+    "title": "Coinbase chief Armstrong says crypto will become preferred currency of AI",
+    "platform": "news",
+    "content_type": "article",
+    "url": "https://cointelegraph.com/news/coinbase-chief-armstrong-says-crypto-will-be-preferred-currency-of-ai?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published_at": "2026-12-12T12:02:00Z",
+    "engagement": 0,
+    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"> <img alt=\"Coinbase chief Armstrong says crypto will become preferred currency of AI\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9N1P9HWG79J7HM9Q5ETR8WY/hi-who-is-brian-",
+    "tags": [
+      "news",
+      "cointelegraph"
+    ]
+  },
+  {
+    "id": "news_bb6d643c706ad570",
+    "title": "Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report",
+    "platform": "news",
+    "content_type": "article",
+    "url": "https://cointelegraph.com/news/scaramucci-says-bitcoin-price-may-drop-into-the-low-30000-range-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published_at": "2026-12-12T09:13:00Z",
+    "engagement": 0,
+    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"> <img alt=\"Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9MR8D4C06RDZHCMBPRPRBED/anthonyscaramu",
+    "tags": [
+      "news",
+      "cointelegraph"
+    ]
+  },
+  {
+    "id": "news_7174a405e1796c62",
+    "title": "ECB considering adaptable digital euro protected by ‘cryptoagility,’ report says",
+    "platform": "news",
+    "content_type": "article",
+    "url": "https://cointelegraph.com/news/ecb-considering-adaptable-digital-euro-protected-by-cryptoagility-report-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published_at": "2026-12-12T06:44:00Z",
+    "engagement": 0,
+    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"> <img alt=\"ECB considering adaptable digital euro protected by ‘cryptoagility,’ report says\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9MFR9GHPC6KJ8BKNK83SWC2/hi-digiti",
+    "tags": [
+      "news",
+      "cointelegraph"
+    ]
+  },
+  {
+    "id": "news_811b2e174c1380a1",
+    "title": "After AI ate the seed funding, crypto venture faces 2027 reckoning",
+    "platform": "news",
+    "content_type": "article",
+    "url": "https://www.coindesk.com/business/2026/12/11/after-ai-ate-the-seed-funding-crypto-venture-faces-2027-reckoning",
+    "published_at": "2026-12-11T23:38:01Z",
+    "engagement": 0,
+    "summary": "",
+    "tags": [
+      "news",
+      "coindesk"
     ]
   },
   {
@@ -378,20 +462,6 @@
     ]
   },
   {
-    "id": "news_a7b42771118fdb2d",
-    "title": "Bitcoin extends losses as AI financing fears hit Asian stocks",
-    "platform": "news",
-    "content_type": "article",
-    "url": "https://cointelegraph.com/markets/bitcoin-losses-ai-financing-fears-asian-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published_at": "2026-12-11T07:58:36Z",
-    "engagement": 0,
-    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"> <img alt=\"Bitcoin extends losses as AI financing fears hit Asian stocks\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9HZEE06G99VHCXCQMHRT21N/crypto-bitcoin-falling-1.jpg",
-    "tags": [
-      "news",
-      "cointelegraph"
-    ]
-  },
-  {
     "id": "news_fbbc96f1e82c56cb",
     "title": "Zcash’s quantum-resistant payment upgrade goes live on official testnet",
     "platform": "news",
@@ -445,62 +515,6 @@
     "tags": [
       "news",
       "coindesk"
-    ]
-  },
-  {
-    "id": "news_ade0d4512006201e",
-    "title": "Japan's SBI faces $100 million paper loss on XRP treasury firm Evernorth",
-    "platform": "news",
-    "content_type": "article",
-    "url": "https://www.coindesk.com/markets/2026/12/11/japan-s-sbi-faces-usd100-million-paper-loss-on-xrp-treasury-firm-evernorth",
-    "published_at": "2026-12-11T05:31:40Z",
-    "engagement": 0,
-    "summary": "",
-    "tags": [
-      "news",
-      "coindesk"
-    ]
-  },
-  {
-    "id": "news_9bb7ee9763c74bb6",
-    "title": "KuCoin calls EU sanctions plan confusing, says it was never heard",
-    "platform": "news",
-    "content_type": "article",
-    "url": "https://www.coindesk.com/policy/2026/12/10/crypto-exchange-kucoin-hits-back-at-proposed-eu-russia-sanctions-slap",
-    "published_at": "2026-12-11T05:09:14Z",
-    "engagement": 0,
-    "summary": "",
-    "tags": [
-      "news",
-      "coindesk"
-    ]
-  },
-  {
-    "id": "news_c3fea0259c0083ee",
-    "title": "Anthropic warns it may be unable to stop AI from deploying itself",
-    "platform": "news",
-    "content_type": "article",
-    "url": "https://cointelegraph.com/news/anthropic-warns-it-may-be-unable-to-stop-ai-from-deploying-itself?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published_at": "2026-12-11T03:51:23Z",
-    "engagement": 0,
-    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"> <img alt=\"Anthropic warns it may be unable to stop AI from deploying itself\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/09/01M2G1M9RG81KG7CSFP69XNX5A/hi-what-is-chaosgpt-an-a",
-    "tags": [
-      "news",
-      "cointelegraph"
-    ]
-  },
-  {
-    "id": "news_0b702d6d14ec1583",
-    "title": "Tezos co-founder pitches emergency ‘rescue keys’ in post-quantum upgrade",
-    "platform": "news",
-    "content_type": "article",
-    "url": "https://cointelegraph.com/news/tezos-co-founder-pitches-emergency-rescue-keys-in-post-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published_at": "2026-12-11T02:43:27Z",
-    "engagement": 0,
-    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"> <img alt=\"Tezos co-founder pitches emergency ‘rescue keys’ in post-quantum upgrade\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9HFG49YZGNYJWR092TPTA23/hi-confusion-with",
-    "tags": [
-      "news",
-      "cointelegraph"
     ]
   },
   {
@@ -610,20 +624,6 @@
     "published_at": "2026-12-10T14:11:40Z",
     "engagement": 0,
     "summary": "Warsh and the Fed hiked rates 25 bps at FOMC yesterday, but the bigger news was their forward-looking dot plot.",
-    "tags": [
-      "news",
-      "decrypt"
-    ]
-  },
-  {
-    "id": "news_83f5f0517a49cdda",
-    "title": "Another $24M of Irish Drug Dealer's 'Lost' Bitcoin Moves to Coinbase",
-    "platform": "news",
-    "content_type": "article",
-    "url": "https://decrypt.co/384944/another-24m-of-irish-drug-dealers-lost-bitcoin-moves-to-coinbase",
-    "published_at": "2026-12-10T14:02:20Z",
-    "engagement": 0,
-    "summary": "Another 500 BTC wallet linked to Clifton Collins sent its coins to Coinbase on Wednesday, the sixth to move this year, Arkham data shows.",
     "tags": [
       "news",
       "decrypt"
