@@ -1,16 +1,30 @@
 [
   {
-    "id": "coingecko_pudgy-penguins",
-    "title": "Pudgy Penguins (PENGU) is trending on CoinGecko",
+    "id": "coingecko_pi-network",
+    "title": "Pi Network (PI) is trending on CoinGecko",
     "platform": "coingecko",
     "content_type": "trending",
-    "url": "https://www.coingecko.com/en/coins/pudgy-penguins",
-    "published_at": "2026-12-13T22:36:30Z",
+    "url": "https://www.coingecko.com/en/coins/pi-network",
+    "published_at": "2026-12-14T10:28:42Z",
     "engagement": 10,
-    "summary": "Pudgy Penguins is currently trending on CoinGecko, ranked #140 by market cap. Trending position #1.",
+    "summary": "Pi Network is currently trending on CoinGecko, ranked #79 by market cap. Trending position #1.",
     "tags": [
       "trending",
-      "pengu"
+      "pi"
+    ]
+  },
+  {
+    "id": "coingecko_bitway",
+    "title": "Bitway (BTW) is trending on CoinGecko",
+    "platform": "coingecko",
+    "content_type": "trending",
+    "url": "https://www.coingecko.com/en/coins/bitway",
+    "published_at": "2026-12-14T10:28:42Z",
+    "engagement": 9,
+    "summary": "Bitway is currently trending on CoinGecko, ranked #28 by market cap. Trending position #2.",
+    "tags": [
+      "trending",
+      "btw"
     ]
   },
   {
@@ -19,82 +33,124 @@
     "platform": "coingecko",
     "content_type": "trending",
     "url": "https://www.coingecko.com/en/coins/bitcoin",
-    "published_at": "2026-12-13T22:36:30Z",
-    "engagement": 9,
-    "summary": "Bitcoin is currently trending on CoinGecko, ranked #1 by market cap. Trending position #2.",
+    "published_at": "2026-12-14T10:28:42Z",
+    "engagement": 8,
+    "summary": "Bitcoin is currently trending on CoinGecko, ranked #1 by market cap. Trending position #3.",
     "tags": [
       "trending",
       "btc"
     ]
   },
   {
-    "id": "coingecko_pi-network",
-    "title": "Pi Network (PI) is trending on CoinGecko",
+    "id": "coingecko_sui",
+    "title": "Sui (SUI) is trending on CoinGecko",
     "platform": "coingecko",
     "content_type": "trending",
-    "url": "https://www.coingecko.com/en/coins/pi-network",
-    "published_at": "2026-12-13T22:36:30Z",
-    "engagement": 8,
-    "summary": "Pi Network is currently trending on CoinGecko, ranked #79 by market cap. Trending position #3.",
-    "tags": [
-      "trending",
-      "pi"
-    ]
-  },
-  {
-    "id": "coingecko_evaa-protocol",
-    "title": "EVAA Protocol (EVAA) is trending on CoinGecko",
-    "platform": "coingecko",
-    "content_type": "trending",
-    "url": "https://www.coingecko.com/en/coins/evaa-protocol",
-    "published_at": "2026-12-13T22:36:30Z",
+    "url": "https://www.coingecko.com/en/coins/sui",
+    "published_at": "2026-12-14T10:28:42Z",
     "engagement": 7,
-    "summary": "EVAA Protocol is currently trending on CoinGecko, ranked #1008 by market cap. Trending position #4.",
+    "summary": "Sui is currently trending on CoinGecko, ranked #34 by market cap. Trending position #4.",
     "tags": [
       "trending",
-      "evaa"
+      "sui"
     ]
   },
   {
-    "id": "coingecko_hyperliquid",
-    "title": "Hyperliquid (HYPE) is trending on CoinGecko",
+    "id": "coingecko_pump-fun",
+    "title": "Pump.fun (PUMP) is trending on CoinGecko",
     "platform": "coingecko",
     "content_type": "trending",
-    "url": "https://www.coingecko.com/en/coins/hyperliquid",
-    "published_at": "2026-12-13T22:36:30Z",
+    "url": "https://www.coingecko.com/en/coins/pump-fun",
+    "published_at": "2026-12-14T10:28:42Z",
     "engagement": 6,
-    "summary": "Hyperliquid is currently trending on CoinGecko, ranked #10 by market cap. Trending position #5.",
+    "summary": "Pump.fun is currently trending on CoinGecko, ranked #67 by market cap. Trending position #5.",
     "tags": [
       "trending",
-      "hype"
+      "pump"
     ]
   },
   {
-    "id": "coingecko_internet-computer",
-    "title": "Internet Computer (ICP) is trending on CoinGecko",
+    "id": "coingecko_zcash",
+    "title": "Zcash (ZEC) is trending on CoinGecko",
     "platform": "coingecko",
     "content_type": "trending",
-    "url": "https://www.coingecko.com/en/coins/internet-computer",
-    "published_at": "2026-12-13T22:36:30Z",
+    "url": "https://www.coingecko.com/en/coins/zcash",
+    "published_at": "2026-12-14T10:28:42Z",
     "engagement": 5,
-    "summary": "Internet Computer is currently trending on CoinGecko, ranked #70 by market cap. Trending position #6.",
+    "summary": "Zcash is currently trending on CoinGecko, ranked #11 by market cap. Trending position #6.",
     "tags": [
       "trending",
-      "icp"
+      "zec"
     ]
   },
   {
-    "id": "coingecko_pons",
-    "title": "Pons (PONS) is trending on CoinGecko",
+    "id": "coingecko_ethena",
+    "title": "Ethena (ENA) is trending on CoinGecko",
     "platform": "coingecko",
     "content_type": "trending",
-    "url": "https://www.coingecko.com/en/coins/pons",
-    "published_at": "2026-12-13T22:36:30Z",
+    "url": "https://www.coingecko.com/en/coins/ethena",
+    "published_at": "2026-12-14T10:28:42Z",
     "engagement": 4,
-    "summary": "Pons is currently trending on CoinGecko, ranked #228 by market cap. Trending position #7.",
+    "summary": "Ethena is currently trending on CoinGecko, ranked #52 by market cap. Trending position #7.",
     "tags": [
       "trending",
-      "pons"
+      "ena"
+    ]
+  },
+  {
+    "id": "coingecko_ethereum",
+    "title": "Ethereum (ETH) is trending on CoinGecko",
+    "platform": "coingecko",
+    "content_type": "trending",
+    "url": "https://www.coingecko.com/en/coins/ethereum",
+    "published_at": "2026-12-14T10:28:42Z",
+    "engagement": 3,
+    "summary": "Ethereum is currently trending on CoinGecko, ranked #2 by market cap. Trending position #8.",
+    "tags": [
+      "trending",
+      "eth"
+    ]
+  },
+  {
+    "id": "coingecko_pudgy-penguins",
+    "title": "Pudgy Penguins (PENGU) is trending on CoinGecko",
+    "platform": "coingecko",
+    "content_type": "trending",
+    "url": "https://www.coingecko.com/en/coins/pudgy-penguins",
+    "published_at": "2026-12-14T10:28:42Z",
+    "engagement": 2,
+    "summary": "Pudgy Penguins is currently trending on CoinGecko, ranked #142 by market cap. Trending position #9.",
+    "tags": [
+      "trending",
+      "pengu"
+    ]
+  },
+  {
+    "id": "coingecko_near",
+    "title": "NEAR Protocol (NEAR) is trending on CoinGecko",
+    "platform": "coingecko",
+    "content_type": "trending",
+    "url": "https://www.coingecko.com/en/coins/near",
+    "published_at": "2026-12-14T10:28:42Z",
+    "engagement": 1,
+    "summary": "NEAR Protocol is currently trending on CoinGecko, ranked #23 by market cap. Trending position #10.",
+    "tags": [
+      "trending",
+      "near"
+    ]
+  },
+  {
+    "id": "coingecko_zetachain",
+    "title": "ZetaChain (ZETA) is trending on CoinGecko",
+    "platform": "coingecko",
+    "content_type": "trending",
+    "url": "https://www.coingecko.com/en/coins/zetachain",
+    "published_at": "2026-12-14T10:28:42Z",
+    "engagement": 0,
+    "summary": "ZetaChain is currently trending on CoinGecko, ranked #417 by market cap. Trending position #11.",
+    "tags": [
+      "trending",
+      "zeta"
     ]
   },
   {
@@ -103,9 +159,9 @@
     "platform": "coingecko",
     "content_type": "trending",
     "url": "https://www.coingecko.com/en/coins/ripple",
-    "published_at": "2026-12-13T22:36:30Z",
-    "engagement": 3,
-    "summary": "XRP is currently trending on CoinGecko, ranked #6 by market cap. Trending position #8.",
+    "published_at": "2026-12-14T10:28:42Z",
+    "engagement": -1,
+    "summary": "XRP is currently trending on CoinGecko, ranked #6 by market cap. Trending position #12.",
     "tags": [
       "trending",
       "xrp"
@@ -117,96 +173,40 @@
     "platform": "coingecko",
     "content_type": "trending",
     "url": "https://www.coingecko.com/en/coins/pearl-2",
-    "published_at": "2026-12-13T22:36:30Z",
-    "engagement": 2,
-    "summary": "Pearl is currently trending on CoinGecko, ranked #82 by market cap. Trending position #9.",
+    "published_at": "2026-12-14T10:28:42Z",
+    "engagement": -2,
+    "summary": "Pearl is currently trending on CoinGecko, ranked #83 by market cap. Trending position #13.",
     "tags": [
       "trending",
       "pearl"
     ]
   },
   {
-    "id": "coingecko_solana",
-    "title": "Solana (SOL) is trending on CoinGecko",
+    "id": "coingecko_openeden",
+    "title": "OpenEden (EDEN) is trending on CoinGecko",
     "platform": "coingecko",
     "content_type": "trending",
-    "url": "https://www.coingecko.com/en/coins/solana",
-    "published_at": "2026-12-13T22:36:30Z",
-    "engagement": 1,
-    "summary": "Solana is currently trending on CoinGecko, ranked #7 by market cap. Trending position #10.",
-    "tags": [
-      "trending",
-      "sol"
-    ]
-  },
-  {
-    "id": "coingecko_avalanche-2",
-    "title": "Avalanche (AVAX) is trending on CoinGecko",
-    "platform": "coingecko",
-    "content_type": "trending",
-    "url": "https://www.coingecko.com/en/coins/avalanche-2",
-    "published_at": "2026-12-13T22:36:30Z",
-    "engagement": 0,
-    "summary": "Avalanche is currently trending on CoinGecko, ranked #29 by market cap. Trending position #11.",
-    "tags": [
-      "trending",
-      "avax"
-    ]
-  },
-  {
-    "id": "coingecko_quantus",
-    "title": "Quantus (QTC) is trending on CoinGecko",
-    "platform": "coingecko",
-    "content_type": "trending",
-    "url": "https://www.coingecko.com/en/coins/quantus",
-    "published_at": "2026-12-13T22:36:30Z",
-    "engagement": -1,
-    "summary": "Quantus is currently trending on CoinGecko, ranked #925 by market cap. Trending position #12.",
-    "tags": [
-      "trending",
-      "qtc"
-    ]
-  },
-  {
-    "id": "coingecko_nesa",
-    "title": "Nesa (NES) is trending on CoinGecko",
-    "platform": "coingecko",
-    "content_type": "trending",
-    "url": "https://www.coingecko.com/en/coins/nesa",
-    "published_at": "2026-12-13T22:36:30Z",
-    "engagement": -2,
-    "summary": "Nesa is currently trending on CoinGecko, ranked #456 by market cap. Trending position #13.",
-    "tags": [
-      "trending",
-      "nes"
-    ]
-  },
-  {
-    "id": "coingecko_pancakeswap-token",
-    "title": "PancakeSwap (CAKE) is trending on CoinGecko",
-    "platform": "coingecko",
-    "content_type": "trending",
-    "url": "https://www.coingecko.com/en/coins/pancakeswap-token",
-    "published_at": "2026-12-13T22:36:30Z",
+    "url": "https://www.coingecko.com/en/coins/openeden",
+    "published_at": "2026-12-14T10:28:42Z",
     "engagement": -3,
-    "summary": "PancakeSwap is currently trending on CoinGecko, ranked #94 by market cap. Trending position #14.",
+    "summary": "OpenEden is currently trending on CoinGecko, ranked #352 by market cap. Trending position #14.",
     "tags": [
       "trending",
-      "cake"
+      "eden"
     ]
   },
   {
-    "id": "coingecko_aave",
-    "title": "Aave (AAVE) is trending on CoinGecko",
+    "id": "coingecko_bittensor",
+    "title": "Bittensor (TAO) is trending on CoinGecko",
     "platform": "coingecko",
     "content_type": "trending",
-    "url": "https://www.coingecko.com/en/coins/aave",
-    "published_at": "2026-12-13T22:36:30Z",
+    "url": "https://www.coingecko.com/en/coins/bittensor",
+    "published_at": "2026-12-14T10:28:42Z",
     "engagement": -4,
-    "summary": "Aave is currently trending on CoinGecko, ranked #52 by market cap. Trending position #15.",
+    "summary": "Bittensor is currently trending on CoinGecko, ranked #43 by market cap. Trending position #15.",
     "tags": [
       "trending",
-      "aave"
+      "tao"
     ]
   }
 ]
