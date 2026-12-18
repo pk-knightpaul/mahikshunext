@@ -1,5 +1,103 @@
 [
   {
+    "id": "news_fd9884512da980cb",
+    "title": "Bullish, Equiniti get SEC no-action relief to bridge traditional and digital shares",
+    "platform": "news",
+    "content_type": "article",
+    "url": "https://www.coindesk.com/tokenization/2026/12/18/bullish-equiniti-get-sec-no-action-relief-to-bridge-traditional-and-digital-shares",
+    "published_at": "2026-12-18T19:09:13Z",
+    "engagement": 0,
+    "summary": "",
+    "tags": [
+      "news",
+      "coindesk"
+    ]
+  },
+  {
+    "id": "news_014c14f4dab06131",
+    "title": "Coinbase taps former Deribit CEO Luuk Strijers to lead exchange business in reorganization",
+    "platform": "news",
+    "content_type": "article",
+    "url": "https://www.coindesk.com/business/2026/12/18/coinbase-taps-former-deribit-ceo-luuk-strijers-to-lead-exchange-business-in-reorganization",
+    "published_at": "2026-12-18T19:02:37Z",
+    "engagement": 0,
+    "summary": "",
+    "tags": [
+      "news",
+      "coindesk"
+    ]
+  },
+  {
+    "id": "news_81545e9c95af3846",
+    "title": "Coinbase Drops Identity Verification Provider After Customer Data Breach",
+    "platform": "news",
+    "content_type": "article",
+    "url": "https://decrypt.co/385389/coinbase-drops-identity-verification-provider-customer-data-breach",
+    "published_at": "2026-12-18T17:52:03Z",
+    "engagement": 0,
+    "summary": "Coinbase says customer funds remain secure, but it has stopped sharing information with the identity verification company after a security breach affected an undisclosed number of the crypto exchange’s customers.",
+    "tags": [
+      "news",
+      "decrypt"
+    ]
+  },
+  {
+    "id": "news_69d8e734d905050b",
+    "title": "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
+    "platform": "news",
+    "content_type": "article",
+    "url": "https://cointelegraph.com/markets/bitcoin-reclaims-45k-japan-raises-interest-rates-31-year-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published_at": "2026-12-18T17:40:44Z",
+    "engagement": 0,
+    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"> <img alt=\"Bitcoin reclaims $45K as Japan raises interest rates to 31-year high\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA502FRBQ7RZ74756ZM4KGB5/people-street-bitcoin",
+    "tags": [
+      "news",
+      "cointelegraph"
+    ]
+  },
+  {
+    "id": "news_b3010038e9e54d7b",
+    "title": "Bitcoin Whale Moves $23 Million in BTC After 15 Years of Dormancy",
+    "platform": "news",
+    "content_type": "article",
+    "url": "https://decrypt.co/385375/bitcoin-whale-moves-23-million-btc-15-years-dormancy",
+    "published_at": "2026-12-18T17:08:44Z",
+    "engagement": 0,
+    "summary": "The coins were worth just over $4,000 in 2011. The transfer comes amid a wave of activity among early Bitcoin holders, but there's no evidence the whale actually sold them.",
+    "tags": [
+      "news",
+      "decrypt"
+    ]
+  },
+  {
+    "id": "news_043a2bf5f6f78168",
+    "title": "Here’s what happened in crypto today",
+    "platform": "news",
+    "content_type": "article",
+    "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published_at": "2026-12-18T14:43:56Z",
+    "engagement": 0,
+    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"> <img alt=\"Here’s what happened in crypto today\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg\" /> </p> <p>Need to know what ha",
+    "tags": [
+      "news",
+      "cointelegraph"
+    ]
+  },
+  {
+    "id": "news_6ec86a3bc45f05aa",
+    "title": "Bitget secures Dubai license for spot and margin crypto trading",
+    "platform": "news",
+    "content_type": "article",
+    "url": "https://cointelegraph.com/news/bitget-receives-full-vasp-license-dubais-vara?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published_at": "2026-12-18T14:35:31Z",
+    "engagement": 0,
+    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"> <img alt=\"Bitget secures Dubai license for spot and margin crypto trading\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA4PBPWY38NRNSY4VR13P0KA/hi-follow-up-license-block",
+    "tags": [
+      "news",
+      "cointelegraph"
+    ]
+  },
+  {
     "id": "news_7fd35111e92217ac",
     "title": "World Liberty Financial agrees to pay $36.5K in Justin Sun legal costs",
     "platform": "news",
@@ -113,7 +211,7 @@
   },
   {
     "id": "news_14f9353e756f6c2a",
-    "title": "Live updates: Bitcoin slips to $44,000 as tech stocks hold most of Thursday’s gains",
+    "title": "Live updates: Bitcoin pulls off worst levels as stocks edge higher",
     "platform": "news",
     "content_type": "article",
     "url": "https://www.coindesk.com/tech/2026/12/18/live-updates-bitcoin-slips-to-usd44-000-as-tech-stocks-hold-most-of-thursday-s-gains",
@@ -176,20 +274,6 @@
     "published_at": "2026-12-18T07:24:15Z",
     "engagement": 0,
     "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"> <img alt=\"Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA3X4WBRWQRN3CP6RYNVS6XJ/hi-ethereum-eth-vs-tether.",
-    "tags": [
-      "news",
-      "cointelegraph"
-    ]
-  },
-  {
-    "id": "news_043a2bf5f6f78168",
-    "title": "Here’s what happened in crypto today",
-    "platform": "news",
-    "content_type": "article",
-    "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published_at": "2026-12-18T06:00:00Z",
-    "engagement": 0,
-    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"> <img alt=\"Here’s what happened in crypto today\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg\" /> </p> <p>Need to know what ha",
     "tags": [
       "news",
       "cointelegraph"
@@ -406,20 +490,6 @@
     ]
   },
   {
-    "id": "news_f9efb070d84e1a7e",
-    "title": "Russia, Brazil move to close gaps in crypto regulation",
-    "platform": "news",
-    "content_type": "article",
-    "url": "https://cointelegraph.com/news/russia-brazil-move-close-gaps-crypto-regulation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published_at": "2026-12-17T18:45:33Z",
-    "engagement": 0,
-    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"> <img alt=\"Russia, Brazil move to close gaps in crypto regulation\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA2JAEH0MGD2NR7DBDD5YWXC/book-regulation-lawnew.png\" /> </p>",
-    "tags": [
-      "news",
-      "cointelegraph"
-    ]
-  },
-  {
     "id": "news_1f0af53859252867",
     "title": "Bitcoin Bounces But Fear Index Stays Low: Is a Double Bottom Forming?",
     "platform": "news",
@@ -445,20 +515,6 @@
     "tags": [
       "news",
       "coindesk"
-    ]
-  },
-  {
-    "id": "news_77700f0b0c467916",
-    "title": "Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
-    "platform": "news",
-    "content_type": "article",
-    "url": "https://cointelegraph.com/news/bitcoin-reclaims-45k-tech-stocks-rally-ecb-raises-rates?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published_at": "2026-12-17T17:35:38Z",
-    "engagement": 0,
-    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"> <img alt=\"Bitcoin holds above $45K as tech stocks rally, ECB raises rates\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/09/01M3KCZXGV1C50ET53JWS4RJ0V/hi-can-bitcoins-hard-cap-b",
-    "tags": [
-      "news",
-      "cointelegraph"
     ]
   },
   {
@@ -518,20 +574,6 @@
     ]
   },
   {
-    "id": "news_3807ad6c48f532dd",
-    "title": "Morning Minute: AI Takes Aim at Bitcoin’s Cryptography",
-    "platform": "news",
-    "content_type": "article",
-    "url": "https://decrypt.co/385273/morning-minute-ai-bitcoin-cryptography",
-    "published_at": "2026-12-17T15:27:34Z",
-    "engagement": 0,
-    "summary": "Yet Bitcoin is up 4% overnight despite new cryptography findings and continued outflows. Is it finally time for the Santa Rally?",
-    "tags": [
-      "news",
-      "decrypt"
-    ]
-  },
-  {
     "id": "news_1711f5af13e0cc4a",
     "title": "Kraken's parent bets on tokenization to help private companies raise capital without an IPO",
     "platform": "news",
@@ -580,48 +622,6 @@
     "content_type": "article",
     "url": "https://www.coindesk.com/markets/2026/12/17/nobody-is-leaving-bitcoin-futures-even-at-bear-market-depths-here-s-why-that-matters",
     "published_at": "2026-12-17T09:38:54Z",
-    "engagement": 0,
-    "summary": "",
-    "tags": [
-      "news",
-      "coindesk"
-    ]
-  },
-  {
-    "id": "news_48f995294cb964b5",
-    "title": "Major privacy coin debuts quantum defenses on its mainnet",
-    "platform": "news",
-    "content_type": "article",
-    "url": "https://www.coindesk.com/tech/2026/12/17/major-privacy-coin-debuts-quantum-defenses-on-its-mainnet-with-a-catch",
-    "published_at": "2026-12-17T05:19:56Z",
-    "engagement": 0,
-    "summary": "",
-    "tags": [
-      "news",
-      "coindesk"
-    ]
-  },
-  {
-    "id": "news_9cfe4d310efcc2c5",
-    "title": "From Reading Lips to Guessing PINs: GPT-6.3 Astra Is Getting Creepy",
-    "platform": "news",
-    "content_type": "article",
-    "url": "https://decrypt.co/385260/reading-lips-guessing-pins-gpt-6-3-astra-getting-creepy",
-    "published_at": "2026-12-16T22:15:02Z",
-    "engagement": 0,
-    "summary": "Early experiments suggest OpenAI's newest model can infer information hidden from cameras, raising privacy concerns even as blind tests expose the limitations of its much hyped ability to read lips.",
-    "tags": [
-      "news",
-      "decrypt"
-    ]
-  },
-  {
-    "id": "news_1f62e46db6be493a",
-    "title": "Next U.S. House Speaker pushing AI bill of rights that starts with power to switch it off",
-    "platform": "news",
-    "content_type": "article",
-    "url": "https://www.coindesk.com/policy/2026/12/16/next-u-s-house-speaker-pushing-ai-bill-of-rights-that-starts-with-power-to-switch-it-off",
-    "published_at": "2026-12-16T21:13:58Z",
     "engagement": 0,
     "summary": "",
     "tags": [
