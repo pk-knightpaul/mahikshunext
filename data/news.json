@@ -1,5 +1,75 @@
 [
   {
+    "id": "news_3f9c6756d8855f53",
+    "title": "Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K",
+    "platform": "news",
+    "content_type": "article",
+    "url": "https://cointelegraph.com/markets/ether-reclaims-usdt-largest-bitcoin-below?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published_at": "2026-12-18T07:24:15Z",
+    "engagement": 0,
+    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"> <img alt=\"Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA3X4WBRWQRN3CP6RYNVS6XJ/hi-ethereum-eth-vs-tether.",
+    "tags": [
+      "news",
+      "cointelegraph"
+    ]
+  },
+  {
+    "id": "news_043a2bf5f6f78168",
+    "title": "Here’s what happened in crypto today",
+    "platform": "news",
+    "content_type": "article",
+    "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published_at": "2026-12-18T06:00:00Z",
+    "engagement": 0,
+    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"> <img alt=\"Here’s what happened in crypto today\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg\" /> </p> <p>Need to know what ha",
+    "tags": [
+      "news",
+      "cointelegraph"
+    ]
+  },
+  {
+    "id": "news_85f498ab727f5ef6",
+    "title": "Bitcoin developers pitch 'Waystone' to guard against quantum computers",
+    "platform": "news",
+    "content_type": "article",
+    "url": "https://www.coindesk.com/tech/2026/12/18/bitcoin-developers-pitch-waystone-to-guard-against-quantum-computers",
+    "published_at": "2026-12-18T05:30:56Z",
+    "engagement": 0,
+    "summary": "",
+    "tags": [
+      "news",
+      "coindesk"
+    ]
+  },
+  {
+    "id": "news_fb7eac308217f417",
+    "title": "Crypto firms make case for flexibility in Ethereum’s quantum upgrade",
+    "platform": "news",
+    "content_type": "article",
+    "url": "https://cointelegraph.com/news/crypto-firms-make-case-for-flexibility-in-ethereums-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published_at": "2026-12-18T04:43:46Z",
+    "engagement": 0,
+    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"> <img alt=\"Crypto firms make case for flexibility in Ethereum’s quantum upgrade\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA3PPZJCCNCNM7TMAQZM5GR8/hi-coinbase-wallet-us",
+    "tags": [
+      "news",
+      "cointelegraph"
+    ]
+  },
+  {
+    "id": "news_47b8919115ac6b58",
+    "title": "Coinbase joins OKX in offering retail perpetual futures in Australia",
+    "platform": "news",
+    "content_type": "article",
+    "url": "https://cointelegraph.com/news/coinbase-joins-okx-in-offering-retail-perpetual-futures-in-australia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published_at": "2026-12-18T01:45:14Z",
+    "engagement": 0,
+    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"> <img alt=\"Coinbase joins OKX in offering retail perpetual futures in Australia\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA3BQY9GN0C6GSX7YM3BVFM9/hi-an-overview-of-the",
+    "tags": [
+      "news",
+      "cointelegraph"
+    ]
+  },
+  {
     "id": "news_d1a0e4b346e51544",
     "title": "Block agrees to $964M penalty over Cash App anti-money laundering failures",
     "platform": "news",
@@ -50,20 +120,6 @@
     "published_at": "2026-12-17T22:02:28Z",
     "engagement": 0,
     "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"> <img alt=\"North Korean hackers’ record $8B haul, AI IPOs could hit crypto: Asia Express\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA2ZKRN45ZAMAX08TVXXF7VC/seoul-neon-a",
-    "tags": [
-      "news",
-      "cointelegraph"
-    ]
-  },
-  {
-    "id": "news_043a2bf5f6f78168",
-    "title": "Here’s what happened in crypto today",
-    "platform": "news",
-    "content_type": "article",
-    "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published_at": "2026-12-17T21:59:21Z",
-    "engagement": 0,
-    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"> <img alt=\"Here’s what happened in crypto today\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg\" /> </p> <p>Need to know what ha",
     "tags": [
       "news",
       "cointelegraph"
@@ -378,20 +434,6 @@
     ]
   },
   {
-    "id": "news_9b2f7aeab07c323b",
-    "title": "Fireblocks claims its security tool prevented $500M in potential crypto theft",
-    "platform": "news",
-    "content_type": "article",
-    "url": "https://cointelegraph.com/news/fireblocks-api-system-prevented-500m-crypto-theft?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published_at": "2026-12-17T12:30:46Z",
-    "engagement": 0,
-    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"> <img alt=\"Fireblocks claims its security tool prevented $500M in potential crypto theft\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA1XX3XTX54JWVMQ8H83YQVF/hi-dollar-pe",
-    "tags": [
-      "news",
-      "cointelegraph"
-    ]
-  },
-  {
     "id": "news_a23a7a90bf81c519",
     "title": "Bitcoin's scariest signal is here and it has a bullish history",
     "platform": "news",
@@ -406,20 +448,6 @@
     ]
   },
   {
-    "id": "news_51283ddd750b1c82",
-    "title": "Solana co-founder eyes quantum-resistant block finality in Q1 2027",
-    "platform": "news",
-    "content_type": "article",
-    "url": "https://cointelegraph.com/news/solana-founder-q1-2027-quantum-resistant-consensus-finality?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published_at": "2026-12-17T11:39:11Z",
-    "engagement": 0,
-    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"> <img alt=\"Solana co-founder eyes quantum-resistant block finality in Q1 2027\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/09/01M2J0C2PCAGZC7WZDC6R7BJFX/hi-solana-ecosystem-exp",
-    "tags": [
-      "news",
-      "cointelegraph"
-    ]
-  },
-  {
     "id": "news_4e67174fa9be66aa",
     "title": "Live updates: Bitcoin reclaims $46,000 as Nasdaq rockets 4% higher",
     "platform": "news",
@@ -431,20 +459,6 @@
     "tags": [
       "news",
       "coindesk"
-    ]
-  },
-  {
-    "id": "news_e4fd5b81bdec41a1",
-    "title": "EU adopts 22nd Russia sanctions package targeting crypto firms",
-    "platform": "news",
-    "content_type": "article",
-    "url": "https://cointelegraph.com/news/eu-22-russia-sanctions-package-crypto-firms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published_at": "2026-12-17T10:51:54Z",
-    "engagement": 0,
-    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"> <img alt=\"EU adopts 22nd Russia sanctions package targeting crypto firms\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA1S61STASSJKJJNBSYS4A9P/hi-crypto-offers-russia-no-",
-    "tags": [
-      "news",
-      "cointelegraph"
     ]
   },
   {
@@ -613,20 +627,6 @@
     "tags": [
       "news",
       "decrypt"
-    ]
-  },
-  {
-    "id": "news_ff16a722df8028ce",
-    "title": "2026 in review: War in Iran, AI euphoria, and crypto capitulation",
-    "platform": "news",
-    "content_type": "article",
-    "url": "https://www.coindesk.com/markets/2026/12/16/2026-in-review-war-in-iran-ai-euphoria-and-crypto-capitulation",
-    "published_at": "2026-12-16T16:01:47Z",
-    "engagement": 0,
-    "summary": "",
-    "tags": [
-      "news",
-      "coindesk"
     ]
   }
 ]
