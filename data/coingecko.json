@@ -1,44 +1,72 @@
 [
   {
-    "id": "coingecko_skyai",
-    "title": "SkyAI (SKYAI) is trending on CoinGecko",
+    "id": "coingecko_ondo-finance",
+    "title": "Ondo (ONDO) is trending on CoinGecko",
     "platform": "coingecko",
     "content_type": "trending",
-    "url": "https://www.coingecko.com/en/coins/skyai",
-    "published_at": "2026-12-20T14:05:00Z",
+    "url": "https://www.coingecko.com/en/coins/ondo-finance",
+    "published_at": "2026-12-20T19:03:49Z",
     "engagement": 10,
-    "summary": "SkyAI is currently trending on CoinGecko, ranked #212 by market cap. Trending position #1.",
+    "summary": "Ondo is currently trending on CoinGecko, ranked #68 by market cap. Trending position #1.",
     "tags": [
       "trending",
-      "skyai"
+      "ondo"
     ]
   },
   {
-    "id": "coingecko_solana",
-    "title": "Solana (SOL) is trending on CoinGecko",
+    "id": "coingecko_starknet",
+    "title": "Starknet (STRK) is trending on CoinGecko",
     "platform": "coingecko",
     "content_type": "trending",
-    "url": "https://www.coingecko.com/en/coins/solana",
-    "published_at": "2026-12-20T14:05:00Z",
+    "url": "https://www.coingecko.com/en/coins/starknet",
+    "published_at": "2026-12-20T19:03:49Z",
     "engagement": 9,
-    "summary": "Solana is currently trending on CoinGecko, ranked #7 by market cap. Trending position #2.",
+    "summary": "Starknet is currently trending on CoinGecko, ranked #101 by market cap. Trending position #2.",
     "tags": [
       "trending",
-      "sol"
+      "strk"
     ]
   },
   {
-    "id": "coingecko_arbitrum",
-    "title": "Arbitrum (ARB) is trending on CoinGecko",
+    "id": "coingecko_bitway",
+    "title": "Bitway (BTW) is trending on CoinGecko",
     "platform": "coingecko",
     "content_type": "trending",
-    "url": "https://www.coingecko.com/en/coins/arbitrum",
-    "published_at": "2026-12-20T14:05:00Z",
+    "url": "https://www.coingecko.com/en/coins/bitway",
+    "published_at": "2026-12-20T19:03:49Z",
     "engagement": 8,
-    "summary": "Arbitrum is currently trending on CoinGecko, ranked #72 by market cap. Trending position #3.",
+    "summary": "Bitway is currently trending on CoinGecko, ranked #54 by market cap. Trending position #3.",
     "tags": [
       "trending",
-      "arb"
+      "btw"
+    ]
+  },
+  {
+    "id": "coingecko_dogecoin",
+    "title": "Dogecoin (DOGE) is trending on CoinGecko",
+    "platform": "coingecko",
+    "content_type": "trending",
+    "url": "https://www.coingecko.com/en/coins/dogecoin",
+    "published_at": "2026-12-20T19:03:49Z",
+    "engagement": 7,
+    "summary": "Dogecoin is currently trending on CoinGecko, ranked #13 by market cap. Trending position #4.",
+    "tags": [
+      "trending",
+      "doge"
+    ]
+  },
+  {
+    "id": "coingecko_pearl-2",
+    "title": "Pearl (PEARL) is trending on CoinGecko",
+    "platform": "coingecko",
+    "content_type": "trending",
+    "url": "https://www.coingecko.com/en/coins/pearl-2",
+    "published_at": "2026-12-20T19:03:49Z",
+    "engagement": 6,
+    "summary": "Pearl is currently trending on CoinGecko, ranked #83 by market cap. Trending position #5.",
+    "tags": [
+      "trending",
+      "pearl"
     ]
   },
   {
@@ -47,9 +75,9 @@
     "platform": "coingecko",
     "content_type": "trending",
     "url": "https://www.coingecko.com/en/coins/bitcoin",
-    "published_at": "2026-12-20T14:05:00Z",
-    "engagement": 7,
-    "summary": "Bitcoin is currently trending on CoinGecko, ranked #1 by market cap. Trending position #4.",
+    "published_at": "2026-12-20T19:03:49Z",
+    "engagement": 5,
+    "summary": "Bitcoin is currently trending on CoinGecko, ranked #1 by market cap. Trending position #6.",
     "tags": [
       "trending",
       "btc"
@@ -61,138 +89,26 @@
     "platform": "coingecko",
     "content_type": "trending",
     "url": "https://www.coingecko.com/en/coins/venice-token",
-    "published_at": "2026-12-20T14:05:00Z",
-    "engagement": 6,
-    "summary": "Venice Token is currently trending on CoinGecko, ranked #50 by market cap. Trending position #5.",
+    "published_at": "2026-12-20T19:03:49Z",
+    "engagement": 4,
+    "summary": "Venice Token is currently trending on CoinGecko, ranked #50 by market cap. Trending position #7.",
     "tags": [
       "trending",
       "vvv"
     ]
   },
   {
-    "id": "coingecko_ethena",
-    "title": "Ethena (ENA) is trending on CoinGecko",
+    "id": "coingecko_ripple",
+    "title": "XRP (XRP) is trending on CoinGecko",
     "platform": "coingecko",
     "content_type": "trending",
-    "url": "https://www.coingecko.com/en/coins/ethena",
-    "published_at": "2026-12-20T14:05:00Z",
-    "engagement": 5,
-    "summary": "Ethena is currently trending on CoinGecko, ranked #45 by market cap. Trending position #6.",
-    "tags": [
-      "trending",
-      "ena"
-    ]
-  },
-  {
-    "id": "coingecko_bitway",
-    "title": "Bitway (BTW) is trending on CoinGecko",
-    "platform": "coingecko",
-    "content_type": "trending",
-    "url": "https://www.coingecko.com/en/coins/bitway",
-    "published_at": "2026-12-20T14:05:00Z",
-    "engagement": 4,
-    "summary": "Bitway is currently trending on CoinGecko, ranked #55 by market cap. Trending position #7.",
-    "tags": [
-      "trending",
-      "btw"
-    ]
-  },
-  {
-    "id": "coingecko_initia",
-    "title": "Initia (INIT) is trending on CoinGecko",
-    "platform": "coingecko",
-    "content_type": "trending",
-    "url": "https://www.coingecko.com/en/coins/initia",
-    "published_at": "2026-12-20T14:05:00Z",
+    "url": "https://www.coingecko.com/en/coins/ripple",
+    "published_at": "2026-12-20T19:03:49Z",
     "engagement": 3,
-    "summary": "Initia is currently trending on CoinGecko, ranked #303 by market cap. Trending position #8.",
+    "summary": "XRP is currently trending on CoinGecko, ranked #6 by market cap. Trending position #8.",
     "tags": [
       "trending",
-      "init"
-    ]
-  },
-  {
-    "id": "coingecko_starknet",
-    "title": "Starknet (STRK) is trending on CoinGecko",
-    "platform": "coingecko",
-    "content_type": "trending",
-    "url": "https://www.coingecko.com/en/coins/starknet",
-    "published_at": "2026-12-20T14:05:00Z",
-    "engagement": 2,
-    "summary": "Starknet is currently trending on CoinGecko, ranked #101 by market cap. Trending position #9.",
-    "tags": [
-      "trending",
-      "strk"
-    ]
-  },
-  {
-    "id": "coingecko_spx6900",
-    "title": "SPX6900 (SPX) is trending on CoinGecko",
-    "platform": "coingecko",
-    "content_type": "trending",
-    "url": "https://www.coingecko.com/en/coins/spx6900",
-    "published_at": "2026-12-20T14:05:00Z",
-    "engagement": 1,
-    "summary": "SPX6900 is currently trending on CoinGecko, ranked #128 by market cap. Trending position #10.",
-    "tags": [
-      "trending",
-      "spx"
-    ]
-  },
-  {
-    "id": "coingecko_lighter",
-    "title": "Lighter (LIT) is trending on CoinGecko",
-    "platform": "coingecko",
-    "content_type": "trending",
-    "url": "https://www.coingecko.com/en/coins/lighter",
-    "published_at": "2026-12-20T14:05:00Z",
-    "engagement": 0,
-    "summary": "Lighter is currently trending on CoinGecko, ranked #82 by market cap. Trending position #11.",
-    "tags": [
-      "trending",
-      "lit"
-    ]
-  },
-  {
-    "id": "coingecko_river",
-    "title": "River (RIVER) is trending on CoinGecko",
-    "platform": "coingecko",
-    "content_type": "trending",
-    "url": "https://www.coingecko.com/en/coins/river",
-    "published_at": "2026-12-20T14:05:00Z",
-    "engagement": -1,
-    "summary": "River is currently trending on CoinGecko, ranked #367 by market cap. Trending position #12.",
-    "tags": [
-      "trending",
-      "river"
-    ]
-  },
-  {
-    "id": "coingecko_kaspa",
-    "title": "Kaspa (KAS) is trending on CoinGecko",
-    "platform": "coingecko",
-    "content_type": "trending",
-    "url": "https://www.coingecko.com/en/coins/kaspa",
-    "published_at": "2026-12-20T14:05:00Z",
-    "engagement": -2,
-    "summary": "Kaspa is currently trending on CoinGecko, ranked #84 by market cap. Trending position #13.",
-    "tags": [
-      "trending",
-      "kas"
-    ]
-  },
-  {
-    "id": "coingecko_ethereum",
-    "title": "Ethereum (ETH) is trending on CoinGecko",
-    "platform": "coingecko",
-    "content_type": "trending",
-    "url": "https://www.coingecko.com/en/coins/ethereum",
-    "published_at": "2026-12-20T14:05:00Z",
-    "engagement": -3,
-    "summary": "Ethereum is currently trending on CoinGecko, ranked #2 by market cap. Trending position #14.",
-    "tags": [
-      "trending",
-      "eth"
+      "xrp"
     ]
   },
   {
@@ -201,12 +117,96 @@
     "platform": "coingecko",
     "content_type": "trending",
     "url": "https://www.coingecko.com/en/coins/algorand",
-    "published_at": "2026-12-20T14:05:00Z",
-    "engagement": -4,
-    "summary": "Algorand is currently trending on CoinGecko, ranked #69 by market cap. Trending position #15.",
+    "published_at": "2026-12-20T19:03:49Z",
+    "engagement": 2,
+    "summary": "Algorand is currently trending on CoinGecko, ranked #64 by market cap. Trending position #9.",
     "tags": [
       "trending",
       "algo"
+    ]
+  },
+  {
+    "id": "coingecko_world-liberty-financial",
+    "title": "World Liberty Financial (WLFI) is trending on CoinGecko",
+    "platform": "coingecko",
+    "content_type": "trending",
+    "url": "https://www.coingecko.com/en/coins/world-liberty-financial",
+    "published_at": "2026-12-20T19:03:49Z",
+    "engagement": 1,
+    "summary": "World Liberty Financial is currently trending on CoinGecko, ranked #154 by market cap. Trending position #10.",
+    "tags": [
+      "trending",
+      "wlfi"
+    ]
+  },
+  {
+    "id": "coingecko_solana",
+    "title": "Solana (SOL) is trending on CoinGecko",
+    "platform": "coingecko",
+    "content_type": "trending",
+    "url": "https://www.coingecko.com/en/coins/solana",
+    "published_at": "2026-12-20T19:03:49Z",
+    "engagement": 0,
+    "summary": "Solana is currently trending on CoinGecko, ranked #7 by market cap. Trending position #11.",
+    "tags": [
+      "trending",
+      "sol"
+    ]
+  },
+  {
+    "id": "coingecko_ethena",
+    "title": "Ethena (ENA) is trending on CoinGecko",
+    "platform": "coingecko",
+    "content_type": "trending",
+    "url": "https://www.coingecko.com/en/coins/ethena",
+    "published_at": "2026-12-20T19:03:49Z",
+    "engagement": -1,
+    "summary": "Ethena is currently trending on CoinGecko, ranked #45 by market cap. Trending position #12.",
+    "tags": [
+      "trending",
+      "ena"
+    ]
+  },
+  {
+    "id": "coingecko_virtual-protocol",
+    "title": "Virtuals Protocol (VIRTUAL) is trending on CoinGecko",
+    "platform": "coingecko",
+    "content_type": "trending",
+    "url": "https://www.coingecko.com/en/coins/virtual-protocol",
+    "published_at": "2026-12-20T19:03:49Z",
+    "engagement": -2,
+    "summary": "Virtuals Protocol is currently trending on CoinGecko, ranked #145 by market cap. Trending position #13.",
+    "tags": [
+      "trending",
+      "virtual"
+    ]
+  },
+  {
+    "id": "coingecko_near",
+    "title": "NEAR Protocol (NEAR) is trending on CoinGecko",
+    "platform": "coingecko",
+    "content_type": "trending",
+    "url": "https://www.coingecko.com/en/coins/near",
+    "published_at": "2026-12-20T19:03:49Z",
+    "engagement": -3,
+    "summary": "NEAR Protocol is currently trending on CoinGecko, ranked #24 by market cap. Trending position #14.",
+    "tags": [
+      "trending",
+      "near"
+    ]
+  },
+  {
+    "id": "coingecko_spx6900",
+    "title": "SPX6900 (SPX) is trending on CoinGecko",
+    "platform": "coingecko",
+    "content_type": "trending",
+    "url": "https://www.coingecko.com/en/coins/spx6900",
+    "published_at": "2026-12-20T19:03:49Z",
+    "engagement": -4,
+    "summary": "SPX6900 is currently trending on CoinGecko, ranked #129 by market cap. Trending position #15.",
+    "tags": [
+      "trending",
+      "spx"
     ]
   }
 ]
