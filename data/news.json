@@ -1,5 +1,61 @@
 [
   {
+    "id": "news_043a2bf5f6f78168",
+    "title": "Here’s what happened in crypto today",
+    "platform": "news",
+    "content_type": "article",
+    "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published_at": "2026-12-23T21:19:00Z",
+    "engagement": 0,
+    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"> <img alt=\"Here’s what happened in crypto today\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg\" /> </p> <p>Need to know what ha",
+    "tags": [
+      "news",
+      "cointelegraph"
+    ]
+  },
+  {
+    "id": "news_ecd83ff9a3f1ce0d",
+    "title": "The Year in Ethereum 2026: A Smaller 'Ship of Theseus' Races Quantum and AI Threats",
+    "platform": "news",
+    "content_type": "article",
+    "url": "https://decrypt.co/385622/the-year-in-ethereum-2026-a-smaller-ship-of-theseus-races-quantum-and-ai-threats",
+    "published_at": "2026-12-23T21:01:03Z",
+    "engagement": 0,
+    "summary": "Ethereum's developers spent 2026 planning to rebuild almost the entire protocol, as quantum computing and AI jumped up the threat list.",
+    "tags": [
+      "news",
+      "decrypt"
+    ]
+  },
+  {
+    "id": "news_f0e1866da24b6e3b",
+    "title": "The Year in Bitcoin 2026: War and Cryptography Threats Scare Investors",
+    "platform": "news",
+    "content_type": "article",
+    "url": "https://decrypt.co/385031/the-year-in-bitcoin-2026-war-and-cryptography-threats-scare-investors",
+    "published_at": "2026-12-23T20:01:02Z",
+    "engagement": 0,
+    "summary": "Bitcoin tumbled over the course of the year after war, rising rates, and AI-driven cryptography fears rattled investors.",
+    "tags": [
+      "news",
+      "decrypt"
+    ]
+  },
+  {
+    "id": "news_da133fdcab68729b",
+    "title": "Crypto wallet tracker Cielo to shut down five months after trading bot acquisition",
+    "platform": "news",
+    "content_type": "article",
+    "url": "https://cointelegraph.com/news/crypto-wallet-cielo-shut-down-months-after-trading-bot-acquisition?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published_at": "2026-12-23T19:00:13Z",
+    "engagement": 0,
+    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"> <img alt=\"Crypto wallet tracker Cielo to shut down five months after trading bot acquisition\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAJ1EAV9XZDRVHSKFM1785MA/frustra",
+    "tags": [
+      "news",
+      "cointelegraph"
+    ]
+  },
+  {
     "id": "news_ed4f795fdb433fcf",
     "title": "Zelenskyy signs law regulating Ukraine’s crypto market, taxing profits",
     "platform": "news",
@@ -42,8 +98,36 @@
     ]
   },
   {
+    "id": "news_9a48867c9b578ed0",
+    "title": "From Screen Price to Wallet: How a Tokenized Stock Swap Actually Works",
+    "platform": "news",
+    "content_type": "article",
+    "url": "https://decrypt.co/385634/from-screen-price-to-wallet-how-a-tokenized-stock-swap-actually-works",
+    "published_at": "2026-12-23T14:34:13Z",
+    "engagement": 0,
+    "summary": "A tokenized stock's swap quote can differ from the share price on screen. Here's why—and how it works, from issuer to solver to wallet.",
+    "tags": [
+      "news",
+      "decrypt"
+    ]
+  },
+  {
+    "id": "news_4f743fc3ef83b564",
+    "title": "Morning Minute: Claude Calls Zcash 'Most Sophisticated Cryptography Ever'",
+    "platform": "news",
+    "content_type": "article",
+    "url": "https://decrypt.co/385630/morning-minute-claude-calls-zcash-most-sophisticated-cryptography-ever",
+    "published_at": "2026-12-23T13:16:26Z",
+    "engagement": 0,
+    "summary": "Unsurprisingly, ZEC ripped on the back of that news, surging double digits. The rest of crypto followed in its wake (at least briefly).",
+    "tags": [
+      "news",
+      "decrypt"
+    ]
+  },
+  {
     "id": "news_ff1d79e06e6356c5",
-    "title": "Live updates: Bitcoin slips below $47,000 as inflation data points to more rate hikes",
+    "title": "Live updates: Bitcoin slips back to $47,000 as inflation data points to more rate hikes",
     "platform": "news",
     "content_type": "article",
     "url": "https://www.coindesk.com/tech/2026/12/23/live-updates-bitcoin-trading-near-usd47-000-ahead-of-key-inflation-data",
@@ -67,6 +151,20 @@
     "tags": [
       "news",
       "cointelegraph"
+    ]
+  },
+  {
+    "id": "news_229df4abb91d41de",
+    "title": "Welcome to The Trenches: Decrypt and Phantom's New Meme Coin Situation Room",
+    "platform": "news",
+    "content_type": "article",
+    "url": "https://decrypt.co/385612/welcome-to-the-trenches-decrypt-and-phantoms-new-meme-coin-situation-room",
+    "published_at": "2026-12-23T12:40:51Z",
+    "engagement": 0,
+    "summary": "Live prices, launches and where the money's moving across Solana, Robinhood Chain and Arc. The Trenches is open, brought to you by Phantom.",
+    "tags": [
+      "news",
+      "decrypt"
     ]
   },
   {
@@ -112,6 +210,20 @@
     ]
   },
   {
+    "id": "news_82fbe1ff0cc8b1f1",
+    "title": "Emirati Royal Gives Away 49% Stake in Trump-Backed World Liberty Financial",
+    "platform": "news",
+    "content_type": "article",
+    "url": "https://decrypt.co/385626/emirati-royal-gives-away-49-stake-in-trump-backed-world-liberty-financial",
+    "published_at": "2026-12-23T11:38:12Z",
+    "engagement": 0,
+    "summary": "The stake goes to a trust run by a former Democratic senator, a day after ProPublica traced $366 million to Trump-linked wallets.",
+    "tags": [
+      "news",
+      "decrypt"
+    ]
+  },
+  {
     "id": "news_0b8fee8d4ee3c7ac",
     "title": "Bitcoin traders cling to hedges down to $35,000 as $10.6 billion expiry nears",
     "platform": "news",
@@ -151,6 +263,20 @@
     "tags": [
       "news",
       "cointelegraph"
+    ]
+  },
+  {
+    "id": "news_363b895fcfa68755",
+    "title": "Zcash, Bitcoin Surge As Anthropic Highlights Post-Quantum Cryptography Efforts",
+    "platform": "news",
+    "content_type": "article",
+    "url": "https://decrypt.co/385624/zcash-bitcoin-surge-as-anthropic-highlights-post-quantum-cryptography-efforts",
+    "published_at": "2026-12-23T10:43:50Z",
+    "engagement": 0,
+    "summary": "Privacy coin Zcash jumped double digits as the AI firm singled out its cryptography as \"perhaps the most sophisticated\" deployed.",
+    "tags": [
+      "news",
+      "decrypt"
     ]
   },
   {
@@ -280,31 +406,31 @@
     ]
   },
   {
-    "id": "news_c347caf08461b5c2",
-    "title": "Gemini expands prediction market business as crypto trading slows",
+    "id": "news_1f67bca651cf9f4e",
+    "title": "Five of the Best-Performing Crypto Stocks of 2026",
     "platform": "news",
     "content_type": "article",
-    "url": "https://cointelegraph.com/news/gemini-expands-prediction-market-business-crypto-trading-slows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published_at": "2026-12-22T20:29:20Z",
+    "url": "https://decrypt.co/385506/five-best-performing-crypto-stocks-2026",
+    "published_at": "2026-12-22T19:01:02Z",
     "engagement": 0,
-    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"> <img alt=\"Gemini expands prediction market business as crypto trading slows\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAFFVM5EF557KSRQT36933J2/winklevoss-twins-with-fo",
+    "summary": "Despite a brutal crypto winter, several crypto-related companies delivered impressive gains in 2026, driven by multibillion-dollar AI deals, alternative cryptocurrency investments, and new business models beyond traditional Bitcoin mining.",
     "tags": [
       "news",
-      "cointelegraph"
+      "decrypt"
     ]
   },
   {
-    "id": "news_b25c0511762e5cec",
-    "title": "Nomura’s crypto trading freeze sends staff to padel courts: Report",
+    "id": "news_3f902bcd1332692d",
+    "title": "Decrypt’s Emerging Tech Trend of the Year 2026: Agentic AI",
     "platform": "news",
     "content_type": "article",
-    "url": "https://cointelegraph.com/news/nomuras-crypto-trading-freeze-sends-staff-padel-courts-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published_at": "2026-12-22T19:45:13Z",
+    "url": "https://decrypt.co/385281/decrypt-emerging-tech-trend-2026-agentic-ai",
+    "published_at": "2026-12-22T17:01:03Z",
     "engagement": 0,
-    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"> <img alt=\"Nomura’s crypto trading freeze sends staff to padel courts: Report\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAFBMWZVCCDM2Q76MAPH7M5C/hi-blockchain-in-sport-",
+    "summary": "OpenClaw and Hermes helped turn autonomous AI assistants into a global phenomenon in 2026, pushing tech giants to rethink how people interact with software, the internet, and even digital money.",
     "tags": [
       "news",
-      "cointelegraph"
+      "decrypt"
     ]
   },
   {
@@ -336,6 +462,34 @@
     ]
   },
   {
+    "id": "news_6fd20ad1c6f8a710",
+    "title": "Swedish Prosecutors Target 'VPN-Friendly' Crypto Casino Rainbet",
+    "platform": "news",
+    "content_type": "article",
+    "url": "https://decrypt.co/385607/swedish-prosecutors-target-vpn-friendly-crypto-casino-rainbet",
+    "published_at": "2026-12-22T16:01:02Z",
+    "engagement": 0,
+    "summary": "The probe follows a Guardian and SVT investigation, which found the casino appears to target markets where it isn't licensed.",
+    "tags": [
+      "news",
+      "decrypt"
+    ]
+  },
+  {
+    "id": "news_9c6c5f8ca0c97aed",
+    "title": "'Leverage Has Not Left the Market' as Bitcoin Holds Near $45K",
+    "platform": "news",
+    "content_type": "article",
+    "url": "https://decrypt.co/385608/leverage-has-not-left-the-market-as-bitcoin-holds-near-45k",
+    "published_at": "2026-12-22T15:18:13Z",
+    "engagement": 0,
+    "summary": "Futures and options positions sit at record highs in coin terms, while most Bitcoin is now held at a loss, according to the analytics firm.",
+    "tags": [
+      "news",
+      "decrypt"
+    ]
+  },
+  {
     "id": "news_9366d9a31717eaac",
     "title": "Kraken parent names Abra, Virgo as first firms to raise capital through tokenization platform",
     "platform": "news",
@@ -350,6 +504,20 @@
     ]
   },
   {
+    "id": "news_f6d348bde0e47c48",
+    "title": "Morning Minute: Tom Lee’s Bitmine Hits 5% of Ethereum—Now What?",
+    "platform": "news",
+    "content_type": "article",
+    "url": "https://decrypt.co/385603/morning-minute-tom-lees-bitmine-hits-5-of-ethereum-now-what",
+    "published_at": "2026-12-22T13:06:49Z",
+    "engagement": 0,
+    "summary": "Tom Lee's Bitmine finally reached his goal of accumulating 5% of the ETH supply. So what is he focused on next?",
+    "tags": [
+      "news",
+      "decrypt"
+    ]
+  },
+  {
     "id": "news_7ba3e846801916b0",
     "title": "Live updates: Bitcoin jolted higher after Anthropic research note on cryptography",
     "platform": "news",
@@ -361,6 +529,20 @@
     "tags": [
       "news",
       "coindesk"
+    ]
+  },
+  {
+    "id": "news_9f1c1f43eb5861e2",
+    "title": "Galaxy Digital Must Pay BitGo $100M for Scrapping $1.2B Crypto Merger, Judge Rules",
+    "platform": "news",
+    "content_type": "article",
+    "url": "https://decrypt.co/385602/galaxy-must-pay-bitgo-100m-for-scrapping-1-2b-crypto-merger-judge-rules",
+    "published_at": "2026-12-22T12:56:57Z",
+    "engagement": 0,
+    "summary": "The court also found that Galaxy concealed an SEC enforcement letter from BitGo as the two companies renegotiated the terms of their deal.",
+    "tags": [
+      "news",
+      "decrypt"
     ]
   },
   {
@@ -392,6 +574,20 @@
     ]
   },
   {
+    "id": "news_53458d6a74cd973c",
+    "title": "DOJ Seizes 48 Domains Behind 'PO Wealth Sharing' Crypto Ponzi Scheme",
+    "platform": "news",
+    "content_type": "article",
+    "url": "https://decrypt.co/385599/doj-seizes-48-domains-behind-po-wealth-sharing-crypto-ponzi-scheme",
+    "published_at": "2026-12-22T10:05:07Z",
+    "engagement": 0,
+    "summary": "The Scam Center Strike Force said PO Wealth Sharing and Vantapeak charged 20% withdrawal fees and paid early investors with newer deposits.",
+    "tags": [
+      "news",
+      "decrypt"
+    ]
+  },
+  {
     "id": "news_67c53a28575cdefd",
     "title": "Binance responds to Coinbase's Armstrong: What looked like noise was actually progress in technology",
     "platform": "news",
@@ -417,6 +613,20 @@
     "tags": [
       "news",
       "coindesk"
+    ]
+  },
+  {
+    "id": "news_0937d29aa7057893",
+    "title": "Top 10 Best-Performing Crypto Assets of 2026",
+    "platform": "news",
+    "content_type": "article",
+    "url": "https://decrypt.co/385515/top-10-best-performing-crypto-assets-2026",
+    "published_at": "2026-12-21T19:01:03Z",
+    "engagement": 0,
+    "summary": "Bitcoin lost nearly half its value and the median coin in our snapshot fell 65%, but a handful of tokens tied to buybacks, AI, and privacy still posted big gains.",
+    "tags": [
+      "news",
+      "decrypt"
     ]
   }
 ]
