@@ -1,1 +1,646 @@
-[]
+[
+  {
+    "id": "binance_EWZBUSDT",
+    "title": "Binance lists EWZB/USDT for spot trading",
+    "platform": "binance",
+    "content_type": "listing",
+    "url": "https://www.binance.com/en/trade/EWZB_USDT",
+    "published_at": "2026-12-27T15:52:18Z",
+    "engagement": 0,
+    "summary": "EWZB became newly tradable against USDT on Binance spot markets.",
+    "tags": [
+      "listing",
+      "ewzb"
+    ]
+  },
+  {
+    "id": "binance_KUAISHOUBUSDT",
+    "title": "Binance lists KUAISHOUB/USDT for spot trading",
+    "platform": "binance",
+    "content_type": "listing",
+    "url": "https://www.binance.com/en/trade/KUAISHOUB_USDT",
+    "published_at": "2026-12-27T15:52:18Z",
+    "engagement": 0,
+    "summary": "KUAISHOUB became newly tradable against USDT on Binance spot markets.",
+    "tags": [
+      "listing",
+      "kuaishoub"
+    ]
+  },
+  {
+    "id": "binance_SKDDBUSDT",
+    "title": "Binance lists SKDDB/USDT for spot trading",
+    "platform": "binance",
+    "content_type": "listing",
+    "url": "https://www.binance.com/en/trade/SKDDB_USDT",
+    "published_at": "2026-12-27T15:52:18Z",
+    "engagement": 0,
+    "summary": "SKDDB became newly tradable against USDT on Binance spot markets.",
+    "tags": [
+      "listing",
+      "skddb"
+    ]
+  },
+  {
+    "id": "binance_XIAOMIBUSDT",
+    "title": "Binance lists XIAOMIB/USDT for spot trading",
+    "platform": "binance",
+    "content_type": "listing",
+    "url": "https://www.binance.com/en/trade/XIAOMIB_USDT",
+    "published_at": "2026-12-27T15:52:18Z",
+    "engagement": 0,
+    "summary": "XIAOMIB became newly tradable against USDT on Binance spot markets.",
+    "tags": [
+      "listing",
+      "xiaomib"
+    ]
+  },
+  {
+    "id": "binance_EWJBUSDT",
+    "title": "Binance lists EWJB/USDT for spot trading",
+    "platform": "binance",
+    "content_type": "listing",
+    "url": "https://www.binance.com/en/trade/EWJB_USDT",
+    "published_at": "2026-12-27T15:52:18Z",
+    "engagement": 0,
+    "summary": "EWJB became newly tradable against USDT on Binance spot markets.",
+    "tags": [
+      "listing",
+      "ewjb"
+    ]
+  },
+  {
+    "id": "binance_PREDICTUSDT",
+    "title": "Binance lists PREDICT/USDT for spot trading",
+    "platform": "binance",
+    "content_type": "listing",
+    "url": "https://www.binance.com/en/trade/PREDICT_USDT",
+    "published_at": "2026-12-27T15:52:18Z",
+    "engagement": 0,
+    "summary": "PREDICT became newly tradable against USDT on Binance spot markets.",
+    "tags": [
+      "listing",
+      "predict"
+    ]
+  },
+  {
+    "id": "binance_FRHCBUSDT",
+    "title": "Binance lists FRHCB/USDT for spot trading",
+    "platform": "binance",
+    "content_type": "listing",
+    "url": "https://www.binance.com/en/trade/FRHCB_USDT",
+    "published_at": "2026-12-27T15:52:18Z",
+    "engagement": 0,
+    "summary": "FRHCB became newly tradable against USDT on Binance spot markets.",
+    "tags": [
+      "listing",
+      "frhcb"
+    ]
+  },
+  {
+    "id": "binance_MEITUANBUSDT",
+    "title": "Binance lists MEITUANB/USDT for spot trading",
+    "platform": "binance",
+    "content_type": "listing",
+    "url": "https://www.binance.com/en/trade/MEITUANB_USDT",
+    "published_at": "2026-12-27T15:52:18Z",
+    "engagement": 0,
+    "summary": "MEITUANB became newly tradable against USDT on Binance spot markets.",
+    "tags": [
+      "listing",
+      "meituanb"
+    ]
+  },
+  {
+    "id": "binance_PREDICTUSDC",
+    "title": "Binance lists PREDICT/USDC for spot trading",
+    "platform": "binance",
+    "content_type": "listing",
+    "url": "https://www.binance.com/en/trade/PREDICT_USDC",
+    "published_at": "2026-12-27T15:52:18Z",
+    "engagement": 0,
+    "summary": "PREDICT became newly tradable against USDC on Binance spot markets.",
+    "tags": [
+      "listing",
+      "predict"
+    ]
+  },
+  {
+    "id": "binance_TTWOBUSDT",
+    "title": "Binance lists TTWOB/USDT for spot trading",
+    "platform": "binance",
+    "content_type": "listing",
+    "url": "https://www.binance.com/en/trade/TTWOB_USDT",
+    "published_at": "2026-12-27T15:52:18Z",
+    "engagement": 0,
+    "summary": "TTWOB became newly tradable against USDT on Binance spot markets.",
+    "tags": [
+      "listing",
+      "ttwob"
+    ]
+  },
+  {
+    "id": "binance_IGVBUSDT",
+    "title": "Binance lists IGVB/USDT for spot trading",
+    "platform": "binance",
+    "content_type": "listing",
+    "url": "https://www.binance.com/en/trade/IGVB_USDT",
+    "published_at": "2026-12-27T15:52:18Z",
+    "engagement": 0,
+    "summary": "IGVB became newly tradable against USDT on Binance spot markets.",
+    "tags": [
+      "listing",
+      "igvb"
+    ]
+  },
+  {
+    "id": "binance_MONUSDC",
+    "title": "Binance lists MON/USDC for spot trading",
+    "platform": "binance",
+    "content_type": "listing",
+    "url": "https://www.binance.com/en/trade/MON_USDC",
+    "published_at": "2026-12-27T15:52:18Z",
+    "engagement": 0,
+    "summary": "MON became newly tradable against USDC on Binance spot markets.",
+    "tags": [
+      "listing",
+      "mon"
+    ]
+  },
+  {
+    "id": "binance_TMFBUSDT",
+    "title": "Binance lists TMFB/USDT for spot trading",
+    "platform": "binance",
+    "content_type": "listing",
+    "url": "https://www.binance.com/en/trade/TMFB_USDT",
+    "published_at": "2026-12-27T15:52:18Z",
+    "engagement": 0,
+    "summary": "TMFB became newly tradable against USDT on Binance spot markets.",
+    "tags": [
+      "listing",
+      "tmfb"
+    ]
+  },
+  {
+    "id": "binance_EWZSBUSDT",
+    "title": "Binance lists EWZSB/USDT for spot trading",
+    "platform": "binance",
+    "content_type": "listing",
+    "url": "https://www.binance.com/en/trade/EWZSB_USDT",
+    "published_at": "2026-12-27T15:52:18Z",
+    "engagement": 0,
+    "summary": "EWZSB became newly tradable against USDT on Binance spot markets.",
+    "tags": [
+      "listing",
+      "ewzsb"
+    ]
+  },
+  {
+    "id": "binance_SKUUBUSDT",
+    "title": "Binance lists SKUUB/USDT for spot trading",
+    "platform": "binance",
+    "content_type": "listing",
+    "url": "https://www.binance.com/en/trade/SKUUB_USDT",
+    "published_at": "2026-12-27T15:52:18Z",
+    "engagement": 0,
+    "summary": "SKUUB became newly tradable against USDT on Binance spot markets.",
+    "tags": [
+      "listing",
+      "skuub"
+    ]
+  },
+  {
+    "id": "binance_VSTBUSDT",
+    "title": "Binance lists VSTB/USDT for spot trading",
+    "platform": "binance",
+    "content_type": "listing",
+    "url": "https://www.binance.com/en/trade/VSTB_USDT",
+    "published_at": "2026-12-27T15:52:18Z",
+    "engagement": 0,
+    "summary": "VSTB became newly tradable against USDT on Binance spot markets.",
+    "tags": [
+      "listing",
+      "vstb"
+    ]
+  },
+  {
+    "id": "binance_NVDLBUSDT",
+    "title": "Binance lists NVDLB/USDT for spot trading",
+    "platform": "binance",
+    "content_type": "listing",
+    "url": "https://www.binance.com/en/trade/NVDLB_USDT",
+    "published_at": "2026-12-27T15:52:18Z",
+    "engagement": 0,
+    "summary": "NVDLB became newly tradable against USDT on Binance spot markets.",
+    "tags": [
+      "listing",
+      "nvdlb"
+    ]
+  },
+  {
+    "id": "binance_BSPBUSDT",
+    "title": "Binance lists BSPB/USDT for spot trading",
+    "platform": "binance",
+    "content_type": "listing",
+    "url": "https://www.binance.com/en/trade/BSPB_USDT",
+    "published_at": "2026-12-27T15:52:18Z",
+    "engagement": 0,
+    "summary": "BSPB became newly tradable against USDT on Binance spot markets.",
+    "tags": [
+      "listing",
+      "bspb"
+    ]
+  },
+  {
+    "id": "binance_BRKBBUSDT",
+    "title": "Binance lists BRKBB/USDT for spot trading",
+    "platform": "binance",
+    "content_type": "listing",
+    "url": "https://www.binance.com/en/trade/BRKBB_USDT",
+    "published_at": "2026-12-27T15:52:18Z",
+    "engagement": 0,
+    "summary": "BRKBB became newly tradable against USDT on Binance spot markets.",
+    "tags": [
+      "listing",
+      "brkbb"
+    ]
+  },
+  {
+    "id": "binance_SOXXBUSDT",
+    "title": "Binance lists SOXXB/USDT for spot trading",
+    "platform": "binance",
+    "content_type": "listing",
+    "url": "https://www.binance.com/en/trade/SOXXB_USDT",
+    "published_at": "2026-12-27T15:52:18Z",
+    "engagement": 0,
+    "summary": "SOXXB became newly tradable against USDT on Binance spot markets.",
+    "tags": [
+      "listing",
+      "soxxb"
+    ]
+  },
+  {
+    "id": "binance_TENCENTBUSDT",
+    "title": "Binance lists TENCENTB/USDT for spot trading",
+    "platform": "binance",
+    "content_type": "listing",
+    "url": "https://www.binance.com/en/trade/TENCENTB_USDT",
+    "published_at": "2026-12-27T15:52:18Z",
+    "engagement": 0,
+    "summary": "TENCENTB became newly tradable against USDT on Binance spot markets.",
+    "tags": [
+      "listing",
+      "tencentb"
+    ]
+  },
+  {
+    "id": "binance_ZHONGJIBUSDT",
+    "title": "Binance lists ZHONGJIB/USDT for spot trading",
+    "platform": "binance",
+    "content_type": "listing",
+    "url": "https://www.binance.com/en/trade/ZHONGJIB_USDT",
+    "published_at": "2026-12-27T15:52:18Z",
+    "engagement": 0,
+    "summary": "ZHONGJIB became newly tradable against USDT on Binance spot markets.",
+    "tags": [
+      "listing",
+      "zhongjib"
+    ]
+  },
+  {
+    "id": "binance_GIGADEVBUSDT",
+    "title": "Binance lists GIGADEVB/USDT for spot trading",
+    "platform": "binance",
+    "content_type": "listing",
+    "url": "https://www.binance.com/en/trade/GIGADEVB_USDT",
+    "published_at": "2026-12-27T15:52:18Z",
+    "engagement": 0,
+    "summary": "GIGADEVB became newly tradable against USDT on Binance spot markets.",
+    "tags": [
+      "listing",
+      "gigadevb"
+    ]
+  },
+  {
+    "id": "binance_USDCTHB",
+    "title": "Binance lists USDC/THB for spot trading",
+    "platform": "binance",
+    "content_type": "listing",
+    "url": "https://www.binance.com/en/trade/USDC_THB",
+    "published_at": "2026-12-27T15:52:18Z",
+    "engagement": 0,
+    "summary": "USDC became newly tradable against THB on Binance spot markets.",
+    "tags": [
+      "listing",
+      "usdc"
+    ]
+  },
+  {
+    "id": "binance_BYDBUSDT",
+    "title": "Binance lists BYDB/USDT for spot trading",
+    "platform": "binance",
+    "content_type": "listing",
+    "url": "https://www.binance.com/en/trade/BYDB_USDT",
+    "published_at": "2026-12-27T15:52:18Z",
+    "engagement": 0,
+    "summary": "BYDB became newly tradable against USDT on Binance spot markets.",
+    "tags": [
+      "listing",
+      "bydb"
+    ]
+  },
+  {
+    "id": "binance_IBITBUSDT",
+    "title": "Binance lists IBITB/USDT for spot trading",
+    "platform": "binance",
+    "content_type": "listing",
+    "url": "https://www.binance.com/en/trade/IBITB_USDT",
+    "published_at": "2026-12-27T15:52:18Z",
+    "engagement": 0,
+    "summary": "IBITB became newly tradable against USDT on Binance spot markets.",
+    "tags": [
+      "listing",
+      "ibitb"
+    ]
+  },
+  {
+    "id": "binance_POPMARTBUSDT",
+    "title": "Binance lists POPMARTB/USDT for spot trading",
+    "platform": "binance",
+    "content_type": "listing",
+    "url": "https://www.binance.com/en/trade/POPMARTB_USDT",
+    "published_at": "2026-12-27T15:52:18Z",
+    "engagement": 0,
+    "summary": "POPMARTB became newly tradable against USDT on Binance spot markets.",
+    "tags": [
+      "listing",
+      "popmartb"
+    ]
+  },
+  {
+    "id": "binance_BTCTHB",
+    "title": "Binance lists BTC/THB for spot trading",
+    "platform": "binance",
+    "content_type": "listing",
+    "url": "https://www.binance.com/en/trade/BTC_THB",
+    "published_at": "2026-12-27T15:52:18Z",
+    "engagement": 0,
+    "summary": "BTC became newly tradable against THB on Binance spot markets.",
+    "tags": [
+      "listing",
+      "btc"
+    ]
+  },
+  {
+    "id": "binance_BOTBUSDT",
+    "title": "Binance lists BOTB/USDT for spot trading",
+    "platform": "binance",
+    "content_type": "listing",
+    "url": "https://www.binance.com/en/trade/BOTB_USDT",
+    "published_at": "2026-12-27T15:52:18Z",
+    "engagement": 0,
+    "summary": "BOTB became newly tradable against USDT on Binance spot markets.",
+    "tags": [
+      "listing",
+      "botb"
+    ]
+  },
+  {
+    "id": "binance_MONUSDT",
+    "title": "Binance lists MON/USDT for spot trading",
+    "platform": "binance",
+    "content_type": "listing",
+    "url": "https://www.binance.com/en/trade/MON_USDT",
+    "published_at": "2026-12-27T15:52:18Z",
+    "engagement": 0,
+    "summary": "MON became newly tradable against USDT on Binance spot markets.",
+    "tags": [
+      "listing",
+      "mon"
+    ]
+  },
+  {
+    "id": "binance_MINIMAXBUSDT",
+    "title": "Binance lists MINIMAXB/USDT for spot trading",
+    "platform": "binance",
+    "content_type": "listing",
+    "url": "https://www.binance.com/en/trade/MINIMAXB_USDT",
+    "published_at": "2026-12-27T15:52:18Z",
+    "engagement": 0,
+    "summary": "MINIMAXB became newly tradable against USDT on Binance spot markets.",
+    "tags": [
+      "listing",
+      "minimaxb"
+    ]
+  },
+  {
+    "id": "binance_USDSJPY",
+    "title": "Binance lists USDS/JPY for spot trading",
+    "platform": "binance",
+    "content_type": "listing",
+    "url": "https://www.binance.com/en/trade/USDS_JPY",
+    "published_at": "2026-12-27T15:52:18Z",
+    "engagement": 0,
+    "summary": "USDS became newly tradable against JPY on Binance spot markets.",
+    "tags": [
+      "listing",
+      "usds"
+    ]
+  },
+  {
+    "id": "binance_USDTTHB",
+    "title": "Binance lists USDT/THB for spot trading",
+    "platform": "binance",
+    "content_type": "listing",
+    "url": "https://www.binance.com/en/trade/USDT_THB",
+    "published_at": "2026-12-27T15:52:18Z",
+    "engagement": 0,
+    "summary": "USDT became newly tradable against THB on Binance spot markets.",
+    "tags": [
+      "listing",
+      "usdt"
+    ]
+  },
+  {
+    "id": "binance_GEVBUSDT",
+    "title": "Binance lists GEVB/USDT for spot trading",
+    "platform": "binance",
+    "content_type": "listing",
+    "url": "https://www.binance.com/en/trade/GEVB_USDT",
+    "published_at": "2026-12-27T15:52:18Z",
+    "engagement": 0,
+    "summary": "GEVB became newly tradable against USDT on Binance spot markets.",
+    "tags": [
+      "listing",
+      "gevb"
+    ]
+  },
+  {
+    "id": "binance_ZHIPUBUSDT",
+    "title": "Binance lists ZHIPUB/USDT for spot trading",
+    "platform": "binance",
+    "content_type": "listing",
+    "url": "https://www.binance.com/en/trade/ZHIPUB_USDT",
+    "published_at": "2026-12-27T15:52:18Z",
+    "engagement": 0,
+    "summary": "ZHIPUB became newly tradable against USDT on Binance spot markets.",
+    "tags": [
+      "listing",
+      "zhipub"
+    ]
+  },
+  {
+    "id": "binance_SAPIENJPY",
+    "title": "Binance lists SAPIEN/JPY for spot trading",
+    "platform": "binance",
+    "content_type": "listing",
+    "url": "https://www.binance.com/en/trade/SAPIEN_JPY",
+    "published_at": "2026-12-27T15:52:18Z",
+    "engagement": 0,
+    "summary": "SAPIEN became newly tradable against JPY on Binance spot markets.",
+    "tags": [
+      "listing",
+      "sapien"
+    ]
+  },
+  {
+    "id": "binance_APPBUSDT",
+    "title": "Binance lists APPB/USDT for spot trading",
+    "platform": "binance",
+    "content_type": "listing",
+    "url": "https://www.binance.com/en/trade/APPB_USDT",
+    "published_at": "2026-12-27T15:52:18Z",
+    "engagement": 0,
+    "summary": "APPB became newly tradable against USDT on Binance spot markets.",
+    "tags": [
+      "listing",
+      "appb"
+    ]
+  },
+  {
+    "id": "binance_COSTBUSDT",
+    "title": "Binance lists COSTB/USDT for spot trading",
+    "platform": "binance",
+    "content_type": "listing",
+    "url": "https://www.binance.com/en/trade/COSTB_USDT",
+    "published_at": "2026-12-27T15:52:18Z",
+    "engagement": 0,
+    "summary": "COSTB became newly tradable against USDT on Binance spot markets.",
+    "tags": [
+      "listing",
+      "costb"
+    ]
+  },
+  {
+    "id": "binance_EWTBUSDT",
+    "title": "Binance lists EWTB/USDT for spot trading",
+    "platform": "binance",
+    "content_type": "listing",
+    "url": "https://www.binance.com/en/trade/EWTB_USDT",
+    "published_at": "2026-12-27T15:52:18Z",
+    "engagement": 0,
+    "summary": "EWTB became newly tradable against USDT on Binance spot markets.",
+    "tags": [
+      "listing",
+      "ewtb"
+    ]
+  },
+  {
+    "id": "binance_ARTYBUSDT",
+    "title": "Binance lists ARTYB/USDT for spot trading",
+    "platform": "binance",
+    "content_type": "listing",
+    "url": "https://www.binance.com/en/trade/ARTYB_USDT",
+    "published_at": "2026-12-27T15:52:18Z",
+    "engagement": 0,
+    "summary": "ARTYB became newly tradable against USDT on Binance spot markets.",
+    "tags": [
+      "listing",
+      "artyb"
+    ]
+  },
+  {
+    "id": "binance_IWMBUSDT",
+    "title": "Binance lists IWMB/USDT for spot trading",
+    "platform": "binance",
+    "content_type": "listing",
+    "url": "https://www.binance.com/en/trade/IWMB_USDT",
+    "published_at": "2026-12-27T15:52:18Z",
+    "engagement": 0,
+    "summary": "IWMB became newly tradable against USDT on Binance spot markets.",
+    "tags": [
+      "listing",
+      "iwmb"
+    ]
+  },
+  {
+    "id": "binance_MELIBUSDT",
+    "title": "Binance lists MELIB/USDT for spot trading",
+    "platform": "binance",
+    "content_type": "listing",
+    "url": "https://www.binance.com/en/trade/MELIB_USDT",
+    "published_at": "2026-12-27T15:52:18Z",
+    "engagement": 0,
+    "summary": "MELIB became newly tradable against USDT on Binance spot markets.",
+    "tags": [
+      "listing",
+      "melib"
+    ]
+  },
+  {
+    "id": "binance_MONTRY",
+    "title": "Binance lists MON/TRY for spot trading",
+    "platform": "binance",
+    "content_type": "listing",
+    "url": "https://www.binance.com/en/trade/MON_TRY",
+    "published_at": "2026-12-27T15:52:18Z",
+    "engagement": 0,
+    "summary": "MON became newly tradable against TRY on Binance spot markets.",
+    "tags": [
+      "listing",
+      "mon"
+    ]
+  },
+  {
+    "id": "binance_NUBUSDT",
+    "title": "Binance lists NUB/USDT for spot trading",
+    "platform": "binance",
+    "content_type": "listing",
+    "url": "https://www.binance.com/en/trade/NUB_USDT",
+    "published_at": "2026-12-27T15:52:18Z",
+    "engagement": 0,
+    "summary": "NUB became newly tradable against USDT on Binance spot markets.",
+    "tags": [
+      "listing",
+      "nub"
+    ]
+  },
+  {
+    "id": "binance_KSTRBUSDT",
+    "title": "Binance lists KSTRB/USDT for spot trading",
+    "platform": "binance",
+    "content_type": "listing",
+    "url": "https://www.binance.com/en/trade/KSTRB_USDT",
+    "published_at": "2026-12-27T15:52:18Z",
+    "engagement": 0,
+    "summary": "KSTRB became newly tradable against USDT on Binance spot markets.",
+    "tags": [
+      "listing",
+      "kstrb"
+    ]
+  },
+  {
+    "id": "binance_ANTBUSDT",
+    "title": "Binance lists ANTB/USDT for spot trading",
+    "platform": "binance",
+    "content_type": "listing",
+    "url": "https://www.binance.com/en/trade/ANTB_USDT",
+    "published_at": "2026-12-27T15:52:18Z",
+    "engagement": 0,
+    "summary": "ANTB became newly tradable against USDT on Binance spot markets.",
+    "tags": [
+      "listing",
+      "antb"
+    ]
+  }
+]
