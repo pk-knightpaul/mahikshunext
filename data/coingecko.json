@@ -1,114 +1,16 @@
 [
   {
-    "id": "coingecko_official-trump",
-    "title": "Official Trump (TRUMP) is trending on CoinGecko",
+    "id": "coingecko_bitcoin",
+    "title": "Bitcoin (BTC) is trending on CoinGecko",
     "platform": "coingecko",
     "content_type": "trending",
-    "url": "https://www.coingecko.com/en/coins/official-trump",
-    "published_at": "2027-01-01T21:57:54Z",
+    "url": "https://www.coingecko.com/en/coins/bitcoin",
+    "published_at": "2027-01-02T02:32:40Z",
     "engagement": 10,
-    "summary": "Official Trump is currently trending on CoinGecko, ranked #124 by market cap. Trending position #1.",
+    "summary": "Bitcoin is currently trending on CoinGecko, ranked #1 by market cap. Trending position #1.",
     "tags": [
       "trending",
-      "trump"
-    ]
-  },
-  {
-    "id": "coingecko_magma-finance",
-    "title": "Magma Finance (MAGMA) is trending on CoinGecko",
-    "platform": "coingecko",
-    "content_type": "trending",
-    "url": "https://www.coingecko.com/en/coins/magma-finance",
-    "published_at": "2027-01-01T21:57:54Z",
-    "engagement": 9,
-    "summary": "Magma Finance is currently trending on CoinGecko, ranked #82 by market cap. Trending position #2.",
-    "tags": [
-      "trending",
-      "magma"
-    ]
-  },
-  {
-    "id": "coingecko_venice-token",
-    "title": "Venice Token (VVV) is trending on CoinGecko",
-    "platform": "coingecko",
-    "content_type": "trending",
-    "url": "https://www.coingecko.com/en/coins/venice-token",
-    "published_at": "2027-01-01T21:57:54Z",
-    "engagement": 8,
-    "summary": "Venice Token is currently trending on CoinGecko, ranked #41 by market cap. Trending position #3.",
-    "tags": [
-      "trending",
-      "vvv"
-    ]
-  },
-  {
-    "id": "coingecko_near",
-    "title": "NEAR Protocol (NEAR) is trending on CoinGecko",
-    "platform": "coingecko",
-    "content_type": "trending",
-    "url": "https://www.coingecko.com/en/coins/near",
-    "published_at": "2027-01-01T21:57:54Z",
-    "engagement": 7,
-    "summary": "NEAR Protocol is currently trending on CoinGecko, ranked #24 by market cap. Trending position #4.",
-    "tags": [
-      "trending",
-      "near"
-    ]
-  },
-  {
-    "id": "coingecko_quant-network",
-    "title": "Quant (QNT) is trending on CoinGecko",
-    "platform": "coingecko",
-    "content_type": "trending",
-    "url": "https://www.coingecko.com/en/coins/quant-network",
-    "published_at": "2027-01-01T21:57:54Z",
-    "engagement": 6,
-    "summary": "Quant is currently trending on CoinGecko, ranked #43 by market cap. Trending position #5.",
-    "tags": [
-      "trending",
-      "qnt"
-    ]
-  },
-  {
-    "id": "coingecko_solana",
-    "title": "Solana (SOL) is trending on CoinGecko",
-    "platform": "coingecko",
-    "content_type": "trending",
-    "url": "https://www.coingecko.com/en/coins/solana",
-    "published_at": "2027-01-01T21:57:54Z",
-    "engagement": 5,
-    "summary": "Solana is currently trending on CoinGecko, ranked #7 by market cap. Trending position #6.",
-    "tags": [
-      "trending",
-      "sol"
-    ]
-  },
-  {
-    "id": "coingecko_hyperliquid",
-    "title": "Hyperliquid (HYPE) is trending on CoinGecko",
-    "platform": "coingecko",
-    "content_type": "trending",
-    "url": "https://www.coingecko.com/en/coins/hyperliquid",
-    "published_at": "2027-01-01T21:57:54Z",
-    "engagement": 4,
-    "summary": "Hyperliquid is currently trending on CoinGecko, ranked #11 by market cap. Trending position #7.",
-    "tags": [
-      "trending",
-      "hype"
-    ]
-  },
-  {
-    "id": "coingecko_pump-fun",
-    "title": "Pump.fun (PUMP) is trending on CoinGecko",
-    "platform": "coingecko",
-    "content_type": "trending",
-    "url": "https://www.coingecko.com/en/coins/pump-fun",
-    "published_at": "2027-01-01T21:57:54Z",
-    "engagement": 3,
-    "summary": "Pump.fun is currently trending on CoinGecko, ranked #55 by market cap. Trending position #8.",
-    "tags": [
-      "trending",
-      "pump"
+      "btc"
     ]
   },
   {
@@ -117,26 +19,26 @@
     "platform": "coingecko",
     "content_type": "trending",
     "url": "https://www.coingecko.com/en/coins/starknet",
-    "published_at": "2027-01-01T21:57:54Z",
-    "engagement": 2,
-    "summary": "Starknet is currently trending on CoinGecko, ranked #83 by market cap. Trending position #9.",
+    "published_at": "2027-01-02T02:32:40Z",
+    "engagement": 9,
+    "summary": "Starknet is currently trending on CoinGecko, ranked #83 by market cap. Trending position #2.",
     "tags": [
       "trending",
       "strk"
     ]
   },
   {
-    "id": "coingecko_kaspa",
-    "title": "Kaspa (KAS) is trending on CoinGecko",
+    "id": "coingecko_near",
+    "title": "NEAR Protocol (NEAR) is trending on CoinGecko",
     "platform": "coingecko",
     "content_type": "trending",
-    "url": "https://www.coingecko.com/en/coins/kaspa",
-    "published_at": "2027-01-01T21:57:54Z",
-    "engagement": 1,
-    "summary": "Kaspa is currently trending on CoinGecko, ranked #86 by market cap. Trending position #10.",
+    "url": "https://www.coingecko.com/en/coins/near",
+    "published_at": "2027-01-02T02:32:40Z",
+    "engagement": 8,
+    "summary": "NEAR Protocol is currently trending on CoinGecko, ranked #24 by market cap. Trending position #3.",
     "tags": [
       "trending",
-      "kas"
+      "near"
     ]
   },
   {
@@ -145,26 +47,12 @@
     "platform": "coingecko",
     "content_type": "trending",
     "url": "https://www.coingecko.com/en/coins/zcash",
-    "published_at": "2027-01-01T21:57:54Z",
-    "engagement": 0,
-    "summary": "Zcash is currently trending on CoinGecko, ranked #10 by market cap. Trending position #11.",
+    "published_at": "2027-01-02T02:32:40Z",
+    "engagement": 7,
+    "summary": "Zcash is currently trending on CoinGecko, ranked #10 by market cap. Trending position #4.",
     "tags": [
       "trending",
       "zec"
-    ]
-  },
-  {
-    "id": "coingecko_ondo-finance",
-    "title": "Ondo (ONDO) is trending on CoinGecko",
-    "platform": "coingecko",
-    "content_type": "trending",
-    "url": "https://www.coingecko.com/en/coins/ondo-finance",
-    "published_at": "2027-01-01T21:57:54Z",
-    "engagement": -1,
-    "summary": "Ondo is currently trending on CoinGecko, ranked #78 by market cap. Trending position #12.",
-    "tags": [
-      "trending",
-      "ondo"
     ]
   },
   {
@@ -173,40 +61,152 @@
     "platform": "coingecko",
     "content_type": "trending",
     "url": "https://www.coingecko.com/en/coins/pearl-2",
-    "published_at": "2027-01-01T21:57:54Z",
-    "engagement": -2,
-    "summary": "Pearl is currently trending on CoinGecko, ranked #85 by market cap. Trending position #13.",
+    "published_at": "2027-01-02T02:32:40Z",
+    "engagement": 6,
+    "summary": "Pearl is currently trending on CoinGecko, ranked #84 by market cap. Trending position #5.",
     "tags": [
       "trending",
       "pearl"
     ]
   },
   {
-    "id": "coingecko_stonk-3",
-    "title": "STONK (STONK) is trending on CoinGecko",
+    "id": "coingecko_pi-network",
+    "title": "Pi Network (PI) is trending on CoinGecko",
     "platform": "coingecko",
     "content_type": "trending",
-    "url": "https://www.coingecko.com/en/coins/stonk-3",
-    "published_at": "2027-01-01T21:57:54Z",
-    "engagement": -3,
-    "summary": "STONK is currently trending on CoinGecko, ranked #385 by market cap. Trending position #14.",
+    "url": "https://www.coingecko.com/en/coins/pi-network",
+    "published_at": "2027-01-02T02:32:40Z",
+    "engagement": 5,
+    "summary": "Pi Network is currently trending on CoinGecko, ranked #77 by market cap. Trending position #6.",
     "tags": [
       "trending",
-      "stonk"
+      "pi"
     ]
   },
   {
-    "id": "coingecko_the-open-network",
-    "title": "Gram (prev. Toncoin) (GRAM) is trending on CoinGecko",
+    "id": "coingecko_venice-token",
+    "title": "Venice Token (VVV) is trending on CoinGecko",
     "platform": "coingecko",
     "content_type": "trending",
-    "url": "https://www.coingecko.com/en/coins/the-open-network",
-    "published_at": "2027-01-01T21:57:54Z",
-    "engagement": -4,
-    "summary": "Gram (prev. Toncoin) is currently trending on CoinGecko, ranked #38 by market cap. Trending position #15.",
+    "url": "https://www.coingecko.com/en/coins/venice-token",
+    "published_at": "2027-01-02T02:32:40Z",
+    "engagement": 4,
+    "summary": "Venice Token is currently trending on CoinGecko, ranked #42 by market cap. Trending position #7.",
     "tags": [
       "trending",
-      "gram"
+      "vvv"
+    ]
+  },
+  {
+    "id": "coingecko_magma-finance",
+    "title": "Magma Finance (MAGMA) is trending on CoinGecko",
+    "platform": "coingecko",
+    "content_type": "trending",
+    "url": "https://www.coingecko.com/en/coins/magma-finance",
+    "published_at": "2027-01-02T02:32:40Z",
+    "engagement": 3,
+    "summary": "Magma Finance is currently trending on CoinGecko, ranked #76 by market cap. Trending position #8.",
+    "tags": [
+      "trending",
+      "magma"
+    ]
+  },
+  {
+    "id": "coingecko_ripple",
+    "title": "XRP (XRP) is trending on CoinGecko",
+    "platform": "coingecko",
+    "content_type": "trending",
+    "url": "https://www.coingecko.com/en/coins/ripple",
+    "published_at": "2027-01-02T02:32:40Z",
+    "engagement": 2,
+    "summary": "XRP is currently trending on CoinGecko, ranked #6 by market cap. Trending position #9.",
+    "tags": [
+      "trending",
+      "xrp"
+    ]
+  },
+  {
+    "id": "coingecko_hyperliquid",
+    "title": "Hyperliquid (HYPE) is trending on CoinGecko",
+    "platform": "coingecko",
+    "content_type": "trending",
+    "url": "https://www.coingecko.com/en/coins/hyperliquid",
+    "published_at": "2027-01-02T02:32:40Z",
+    "engagement": 1,
+    "summary": "Hyperliquid is currently trending on CoinGecko, ranked #11 by market cap. Trending position #10.",
+    "tags": [
+      "trending",
+      "hype"
+    ]
+  },
+  {
+    "id": "coingecko_lighter",
+    "title": "Lighter (LIT) is trending on CoinGecko",
+    "platform": "coingecko",
+    "content_type": "trending",
+    "url": "https://www.coingecko.com/en/coins/lighter",
+    "published_at": "2027-01-02T02:32:40Z",
+    "engagement": 0,
+    "summary": "Lighter is currently trending on CoinGecko, ranked #86 by market cap. Trending position #11.",
+    "tags": [
+      "trending",
+      "lit"
+    ]
+  },
+  {
+    "id": "coingecko_sui",
+    "title": "Sui (SUI) is trending on CoinGecko",
+    "platform": "coingecko",
+    "content_type": "trending",
+    "url": "https://www.coingecko.com/en/coins/sui",
+    "published_at": "2027-01-02T02:32:40Z",
+    "engagement": -1,
+    "summary": "Sui is currently trending on CoinGecko, ranked #36 by market cap. Trending position #12.",
+    "tags": [
+      "trending",
+      "sui"
+    ]
+  },
+  {
+    "id": "coingecko_solana",
+    "title": "Solana (SOL) is trending on CoinGecko",
+    "platform": "coingecko",
+    "content_type": "trending",
+    "url": "https://www.coingecko.com/en/coins/solana",
+    "published_at": "2027-01-02T02:32:40Z",
+    "engagement": -2,
+    "summary": "Solana is currently trending on CoinGecko, ranked #7 by market cap. Trending position #13.",
+    "tags": [
+      "trending",
+      "sol"
+    ]
+  },
+  {
+    "id": "coingecko_internet-computer",
+    "title": "Internet Computer (ICP) is trending on CoinGecko",
+    "platform": "coingecko",
+    "content_type": "trending",
+    "url": "https://www.coingecko.com/en/coins/internet-computer",
+    "published_at": "2027-01-02T02:32:40Z",
+    "engagement": -3,
+    "summary": "Internet Computer is currently trending on CoinGecko, ranked #70 by market cap. Trending position #14.",
+    "tags": [
+      "trending",
+      "icp"
+    ]
+  },
+  {
+    "id": "coingecko_banana-gun",
+    "title": "Banana Gun (BANANA) is trending on CoinGecko",
+    "platform": "coingecko",
+    "content_type": "trending",
+    "url": "https://www.coingecko.com/en/coins/banana-gun",
+    "published_at": "2027-01-02T02:32:40Z",
+    "engagement": -4,
+    "summary": "Banana Gun is currently trending on CoinGecko, ranked #634 by market cap. Trending position #15.",
+    "tags": [
+      "trending",
+      "banana"
     ]
   }
 ]
